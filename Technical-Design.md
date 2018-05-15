@@ -26,9 +26,15 @@ The public keys used in the AddressSpec are x.509 encoded public keys with the e
 
 ## Addresses
 
-Internally addresses are 160-bit (20-byte) AddressSpecHashes.  For ease of use and error detection, they are translated into duck32 form for users.  Duck32 is very similar to bech32.  It uses the same base 32 character encoding as bech32 with 5 bytes of checksum.  It also uses the human readable part of the address as a hash component for the checksum.
+Internally addresses are 160-bit (20-byte) AddressSpecHashes.  For ease of use and error detection, they are translated into duck32 form for users.  Duck32 is very similar to bech32.  It uses the same base 32 character encoding as bech32 with 5 bytes of checksum.  It also uses the human readable part of the address as a hash component for the checksum.  That way a testnet address would fail checksum if attempting to use it in mainnet.
 
 Example: snow:62xxv0j0wjwuw5satv5nq89pw7eawpmyu6wyalgd
+
+Can be used without the label on the front:
+
+Example: 62xxv0j0wjwuw5satv5nq89pw7eawpmyu6wyalgd
+
+However, it is encouraged to have the label as it makes things a bit clearer.
 
 For details see [Duck32.java](https://github.com/snowblossomcoin/snowblossom/blob/master/src/Duck32.java)
 
@@ -59,8 +65,28 @@ is fast and does not require the snow fields since the merkle root of each field
 
 ## Snow Fields
 
+A key to the proof of work is to have large deterministic data files to reference.  They need to be large so that it is hard to have them on-chip.  They need to be deterministic so that nodes and clients that don't have them can validate the PoW by checking the merkle hash proofs.
+
 ### Generation
+
+Generating these files is "fun".  They need to be deterministic but also, we need to avoid a situation where someone can keep checkpoints of state to allow them to regenerate arbitrary sections of the files in memory without the whole file.
+
+To do this, the basic algorithm is to write the files as a quick RNG pass with a known seed and then do several passes of
+using the RNG to select an offset, reading the contents, adding that entropy to the RNG and re-writing that offset.  We also keep some large in memory pools of entropy to make it impossible save space by checkpointing any part of the process.
+
+This can be a bit slow and takes a lot of IOPS.  So miners have the option of either generating them or downloading the torrents: [Snow Fields](https://snowblossom.org/snowfields/index.html)
+
+[SnowFall.java](https://github.com/snowblossomcoin/snowblossom/blob/master/src/SnowFall.java)
 
 ### Snow storms
 
+As hardware and techniques improve we want to increase the size of the snow fields as well as increasing the difficulty.
+
+This file defines the progression and sizes of the snow fields: [NetworkParamsProd.java](https://github.com/snowblossomcoin/snowblossom/blob/master/src/NetworkParamsProd.java) 
+
+So it starts with a 1gb field at difficulty 25 and with each difficulty increase of 2 (indicating a 4x hash power increase) the snow field doubles.  As we approach the end of the table, we will generate and validate additional fields long before the network gets there.
+
+The snow required snow field changes when the trailing average difficulty exceeds the defined limit.  This change is called a snow storm.
+
+Miners may also mine at a larger field if they choose to.  For example, if a miner does not have space for both the 32gb and 64gb field, they can switch to the 64gb ahead of time and mine with that before it is required.  The protocol just defines a minimum acceptable field, not a max.
 
