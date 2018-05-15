@@ -1,5 +1,7 @@
 # Technical Design
 
+This page describes the technical design of snowblossom and how it is implemented.
+
 ## Wire protocol
 
 The basis of the wire protocol is [protocol buffers](https://developers.google.com/protocol-buffers/) over [GRPC](https://grpc.io/).  This allows to quickly and clearly define a set of messages and APIs for peer to peer and node to client communications.
@@ -90,3 +92,12 @@ The snow required snow field changes when the trailing average difficulty exceed
 
 Miners may also mine at a larger field if they choose to.  For example, if a miner does not have space for both the 32gb and 64gb field, they can switch to the 64gb ahead of time and mine with that before it is required.  The protocol just defines a minimum acceptable field, not a max.
 
+## UTXO Database
+
+A key part of the implementation is the UTXO database, which is mostly implemented in [UtxoUpdateBuffer](https://github.com/snowblossomcoin/snowblossom/blob/master/src/UtxoUpdateBuffer.java) and [HashedTrie](https://github.com/snowblossomcoin/snowblossom/blob/master/src/trie/HashedTrie.java).
+
+The HashedTrie allows for an unlimited number of UTXO trees to coexist in a single database.  Each node's key in the database is the hash of its contents (including hashes of children nodes).  This way, if two trees refer to the same node, that means those subtrees are identical.  This gives us both a fail-safe (termination in the middle of an update is fine), idempotent (changes will necessarily be stored under different keys as they hash to different values).
+
+This allows the UTXO database to be fast and allow for chain re-orgs in a simple and clean way.
+
+By buffering updates to do in a batch a new block may be processed to determine if its UTXO hash does indeed match the hash produces when including those transactions before committing it to the database.  This allow allows calculating the UTXO root hash to include with block templates for miners.
