@@ -54,6 +54,10 @@ So a reasonable long term storage multisignature scheme might be a 3of3 consisti
 
 Note: the public keys and signature (which need to be included in a spending transaction will be large for that large of RSA).  A transaction spending such a scheme would be at least 4k plus normal transaction overhead, so probably around 4.4k.  Compare to a regular standard EC transction, which is around 270 bytes.
 
+So it might cost more in fees but could easily be worth it.
+
+Also, since Snowblossom is designed to support multiple signing algorithms, if someone comes up with a new signing method it can easily be added.
+
 * [EC - Quantum_computing_attacks](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography#Quantum_computing_attacks)
 * [how-many-qubits-are-required-to-break-rsa-2048-or-4096-with-a-universal-quantum](https://crypto.stackexchange.com/questions/35137/how-many-qubits-are-required-to-break-rsa-2048-or-4096-with-a-universal-quantum)
 
