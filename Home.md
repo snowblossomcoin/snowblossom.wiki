@@ -71,6 +71,10 @@ In my opinion, a cryptocurrency node is like a big public database, which as the
 
 Snowblossom is build where each node acts as a server to light weight clients (like electrum server in bitcoin) and the client can use any node (again, ideally one controlled by the wallet owner).
 
+### UTXO in Block Header
+
+Since the nodes are designed to serve light clients, we've build the UTXO (Unspent Transaction Output) merkle root into the block header.  This way, the nodes can provide cryptographic proof that the results they are giving to clients are the whole and complete truth.  If a node made up or omitted or modified an output the hashes would no longer match and it would be obvious to a client checking the data.
+
 ### Clean new implementation
 
 Most cryptocurrencies are code forks of the bitcoin C++ code base.  Snowblossom is a completely fresh java implementation.  This could be good or bad depending on how it goes, but at least it is something different.
