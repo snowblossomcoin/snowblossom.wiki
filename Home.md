@@ -26,15 +26,18 @@ Snowblossom supports the following signing algorithms.  The user can pick whiche
 
 | Algorithm | Public Key Size | Signature Size | Notes |
 | --- | --- | --- | --- |
-| EC secp256k1 (compressed) | 33 bytes | X | Just like Bitcoin |
-| EC secp384r1 |   |    |  |
-| EC secp521r1 |   |    |  |
-| EC sect571k1 |   |    |  |
-| EC sect571r1 |   |    |  |
-| RSA | key_size/8 | key_size/8 | Pick your own key size |
-| DSA | | | |
-| DSTU4145 | | | |
+| EC secp256k1 (compressed) | 33 | 71 | Just like Bitcoin |
+| EC secp256k1 | 56 | 71 | |
+| EC secp384r1 | 72 | 103 |  |
+| EC secp521r1 | 90 | 138 |  |
+| EC sect571k1 | 96 | 149 |  |
+| EC sect571r1 | 96 | 151 |  |
+| RSA | key_size/8 + 30 | key_size/8 | Pick your own key size |
+| DSA 3072 | 1227 | 70 | |
+| DSTU4145 | 62 to 95 | 44 to 110 | Size options go from DSTU 4145-163 to DSTU 4145-431 |
 
+
+Sizes could vary slightly
 
 
 
