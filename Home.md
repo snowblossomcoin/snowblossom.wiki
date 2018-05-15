@@ -36,7 +36,7 @@ Snowblossom supports the following signing algorithms.  The user can pick whiche
 | DSA 3072 | 1227 | 70 | |
 | DSTU4145 | 62 to 95 | 44 to 110 | Size options go from DSTU 4145-163 to DSTU 4145-431 |
 
-Sizes could vary slightly
+Sizes vary slightly.  This is just a rough idea.
 
 ### Multi-algorithm Multi-sig
 
