@@ -26,7 +26,7 @@ Snowblossom supports the following signing algorithms.  The user can pick whiche
 
 | Algorithm | Public Key Size | Signature Size | Notes |
 | --- | --- | --- | --- |
-| EC secp256k1 (compressed) | 33 | 71 | Just like Bitcoin |
+| EC secp256k1 (compressed) | 33 | 71 | Just like Bitcoin - standard |
 | EC secp256k1 | 56 | 71 | |
 | EC secp384r1 | 72 | 103 |  |
 | EC secp521r1 | 90 | 138 |  |
@@ -36,12 +36,27 @@ Snowblossom supports the following signing algorithms.  The user can pick whiche
 | DSA 3072 | 1227 | 70 | |
 | DSTU4145 | 62 to 95 | 44 to 110 | Size options go from DSTU 4145-163 to DSTU 4145-431 |
 
-
 Sizes could vary slightly
 
-
-
 ### Multi-algorithm Multi-sig
+
+Snowblossom supports multisignature addresses that can take any number and combination of signing algorithms.
+For example, a user could combine standard secp256k1 keys just like Bitcoin multisig.  Or could combine algorithms to meet a specific need.
+
+### Quantum resistant signing
+
+It is estimated by people much smarter than I that 256-bit elliptic curve (like bitcoin uses) could be broken by a quantum computer with about 1600 qubits.  RSA is expected to take 2x the key size (in bits) in qubits.
+
+So a reasonable long term storage multisignature scheme might be a 3of3 consisting of:
+* standard secp256k1 - in case someone breaks factoring to break RSA
+* RSA 8192-bit - in case someone builds a quantum computer with a few thousand qubits
+* DSTU 4145 - just to include something a bit different
+
+Note: the public keys and signature (which need to be included in a spending transaction will be large for that large of RSA).  A transaction spending such a scheme would be at least 4k plus normal transaction overhead, so probably around 4.4k.  Compare to a regular standard EC transction, which is around 270 bytes.
+
+* [EC - Quantum_computing_attacks](https://en.wikipedia.org/wiki/Elliptic-curve_cryptography#Quantum_computing_attacks)
+* [how-many-qubits-are-required-to-break-rsa-2048-or-4096-with-a-universal-quantum](https://crypto.stackexchange.com/questions/35137/how-many-qubits-are-required-to-break-rsa-2048-or-4096-with-a-universal-quantum)
+
 ### Chain based voting clearly implemented
 ### Separate node and wallet
 ### Clean new implementation
