@@ -1,1 +1,4 @@
-Welcome to the snowblossom wiki!
+# Snowblossom Cryptocurency
+
+![tree](https://snowblossom.org/img/baretree-small.jpg)
+
