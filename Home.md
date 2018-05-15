@@ -58,7 +58,15 @@ Note: the public keys and signature (which need to be included in a spending tra
 * [how-many-qubits-are-required-to-break-rsa-2048-or-4096-with-a-universal-quantum](https://crypto.stackexchange.com/questions/35137/how-many-qubits-are-required-to-break-rsa-2048-or-4096-with-a-universal-quantum)
 
 ### Chain based voting clearly implemented
+
+To keep things simple, each block header has a spot in the protocol where miners can clearly signal agreement or disagreement to numbered proposals.  This is both clear and space efficient. 
+
 ### Separate node and wallet
+
+In my opinion, a cryptocurrency node is like a big public database, which as the public transaction ledger, it is.  For security and isolation reasons it makes sense for that to be separate from the wallet software which holds the private keys.  Ideally for privacy a user would only use a node that they directly control, however it is nice to be able to have that node physically or logically separated from the very important private keys.
+
+Snowblossom is build where each node acts as a server to light weight clients (like electrum server in bitcoin) and the client can use any node (again, ideally one controlled by the wallet owner).
+
 ### Clean new implementation
 
 Most cryptocurrencies are code forks of the bitcoin C++ code base.  Snowblossom is a completely fresh java implementation.  This could be good or bad depending on how it goes, but at least it is something different.
