@@ -2,11 +2,6 @@
 
 This page describes the technical design of snowblossom and how it is implemented.
 
-:toc: macro
-:toc-title:
-:toclevels: 9
-
-
 ## Wire protocol
 
 The basis of the wire protocol is [protocol buffers](https://developers.google.com/protocol-buffers/) over [GRPC](https://grpc.io/).  This allows to quickly and clearly define a set of messages and APIs for peer to peer and node to client communications.
