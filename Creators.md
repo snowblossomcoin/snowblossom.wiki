@@ -12,5 +12,7 @@
 * 2014-2015 [jelectrum](https://github.com/fireduck64/jelectrum) Java electrum server
 * 2018 [Snowblossom](https://snowblossom.org)
 
+## About Me
 
+Without really meaning to, the projects I've worked on have ended up being an in depth study of Bitcoin internals.  With my mining pool software I had to get rather intimate with block details.  With my electrum work I got to learn a great deal about UTXO databases, fast and stable local data stores (rocksdb FTW) and the various ways to index and think about block chains.  This has put me in the position to do this snowblossom work learning from many Bitcoin lessons.
 
