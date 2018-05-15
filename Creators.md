@@ -10,6 +10,7 @@
 * 2013 [Sockthing](https://github.com/fireduck64/SockThing) Java bitcoin mining pool software
 * 2013 [Horrible Horrendous Terrible Tremendous Mining Pool](http://hhtt.1209k.com/)
 * 2014-2015 [jelectrum](https://github.com/fireduck64/jelectrum) Java electrum server
+* 2017 [securing bitcoin](https://1209k.com/secure-bitcoin/) a little paper on how to lose coins
 * 2018 [Snowblossom](https://snowblossom.org)
 
 ## About Me
