@@ -1,0 +1,17 @@
+# Networks 
+
+## Prod - snowblossom
+
+The production main network. [NetworkParamsProd](https://github.com/snowblossomcoin/snowblossom/blob/master/src/NetworkParamsProd.java)
+
+## Testnet - teapot
+
+The testing network.  Use for evaluating software, new features, testing, etc.
+
+[NetworkParamsTestnet](https://github.com/snowblossomcoin/snowblossom/blob/master/src/NetworkParamsTestnet.java)
+
+## Regtest - spoon
+
+Local testing and unit tests.  There should be no p2p networking happening, just for single system tests.
+
+[NetworkParamsRegtest](https://github.com/snowblossomcoin/snowblossom/blob/master/src/NetworkParamsRegtest.java)
