@@ -1,4 +1,4 @@
-# Snowblossom Cryptocurency
+# Snowblossom Cryptocurrency
 
 ![tree](https://snowblossom.org/img/baretree-small.jpg)
 
