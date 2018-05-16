@@ -4,6 +4,10 @@
 
 Snowblossom is a fresh and new cryptocurrency based on entirely new code.  It is designed to be as simple as possible while having all the features
 
+## Launch Plan
+
+Our launch plan is to select a Bitcoin block number that will be in the future and announce that number.  Then that block hash will be the required first remark on block zero, so anyone can wait for that and start mining. That way no one has any particular advantage.  No premining, no ICO.
+
 ## New Features
 
 ### IO based Proof of Work
