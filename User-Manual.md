@@ -25,3 +25,8 @@ The testing network.  Use for evaluating software, new features, testing, etc.
 Local testing and unit tests.  There should be no p2p networking happening, just for single system tests.
 
 [NetworkParamsRegtest](https://github.com/snowblossomcoin/snowblossom/blob/master/src/NetworkParamsRegtest.java)
+
+# Windows Notes
+
+[Java SE Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
