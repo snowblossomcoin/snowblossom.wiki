@@ -17,3 +17,18 @@
 
 Without really meaning to, the projects I've worked on have ended up being an in depth study of Bitcoin internals.  With my mining pool software I had to get rather intimate with block details.  With my electrum work I got to learn a great deal about UTXO databases, fast and stable local data stores (rocksdb FTW) and the various ways to index and think about block chains.  This has put me in the position to do this snowblossom work learning from many Bitcoin lessons.
 
+---
+
+# Clueless - Zachary Coon
+
+## Technical Work
+* 2011 Digital Theater District Technician
+* 2014 Wistron Global / Hewlett Packard Application Engineer
+* 2016 Large Scale Hospital Monitoring - Development Operations
+
+## Crypto Related
+* Long time user and moderator of #bitcoin, /r/electrum
+* Various recovery, documentation, and support roles for Bitcoin
+
+## About Me
+Jack of all trades that can operate on software, hardware, and data.  My work has generally revolved around smoothing out operations, site reliability, monitoring, conceptualizing information for laymen or experts, and generally trying to make life easier and safer.
