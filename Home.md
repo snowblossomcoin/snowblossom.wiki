@@ -9,6 +9,9 @@ Snowblossom is a fresh and new cryptocurrency based on entirely new code.  It is
 When Bitcoin block #523850 occurs, the hash will be used as the required first remark of block zero of snowblossom.
 So anyone can wait for that and start mining. That way no one has any particular advantage.  No premining, no ICO.
 
+[NetworkParamsProd.java](https://github.com/snowblossomcoin/snowblossom/blob/master/src/NetworkParamsProd.java#L58)
+
+
 ## New Features
 
 ### IO based Proof of Work
