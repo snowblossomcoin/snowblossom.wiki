@@ -1,3 +1,8 @@
+## Install Java
+
+[Java SE Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+
+
 ## Download Self-contained Zip file
 
 [snow-win-mainnet-launch.zip](https://snowblossom.org/releases/snow-win-mainnet-launch.zip)
