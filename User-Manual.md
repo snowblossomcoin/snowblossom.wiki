@@ -1,3 +1,16 @@
+# Installing
+
+* [Quickstart Windows](https://github.com/snowblossomcoin/snowblossom/wiki/Quickstart-Windows)
+* [Quickstart Debian/Ubuntu](https://github.com/snowblossomcoin/snowblossom/wiki/Quickstart---Debian---Ubuntu)
+
+# Usage
+
+1. Create a wallet. `SnowBlossomClient <conf>`
+2. Use your snow:address to receive funds
+3. Send snow with `SnowBlossomClient <conf> send <amt> <dest_address>`
+
+---
+
 # Networks 
 
 Each of the configs has a line for which network to use.  If not specified, it will default to the main snowblossom network.
