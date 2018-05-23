@@ -61,6 +61,8 @@ So a reasonable long term storage multisignature scheme might be a 3of3 consisti
 * DSTU 4145 - just to include something a bit different
 
 This is enabled in the SnowBlossomClient.  Simply put "key_mode=qhard" in your configuration before you make your wallet.
+
+
 [QHard TX](https://explorer.snowblossom.org/?search=5dc53f864b6d060f218284121e67c3da85ede422ebe28786510dd3ea371c79b0)
 
 Note: the public keys and signature (which need to be included in a spending transaction will be large for that large of RSA).  A transaction spending such a scheme would be at least 4k plus normal transaction overhead, so probably around 4.4k.  Compare to a regular standard EC transction, which is around 270 bytes.
