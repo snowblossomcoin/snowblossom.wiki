@@ -23,6 +23,19 @@ Put the resulting files in the "snow" directory created by extracting the zip fi
 * Run node.bat  
 * That will start up a terminal window, leave that running.
 
+### Sometimes there are problems
+
+If you see Exception in thread "main" java.lang.UnsatisfiedLinkError, you are hitting a rocks db problem:
+
+https://github.com/snowblossomcoin/snowblossom/issues/32
+
+The workaround is to open node.conf, and set:
+```db_type=lobstack```
+
+This will use a key-value store called lobstack that I created.  It is pure java so we avoid strange DLL/JNI issues.
+
+https://github.com/fireduck64/duckutil/tree/master/src/lobstack
+
 ## Start Client
 
 * Run client.bat
