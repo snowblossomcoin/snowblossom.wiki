@@ -14,7 +14,7 @@ Extract that file.
 You can let the miner binary build these automatically, but it does take some time so you may prefer to download them.
 https://snowblossom.org/snowfields/index.html
 
-To start with, you'll probably want snowblossom.0 and snowblossom.1.  More will be required as the network increases hashing power.
+To start with, you'll probably want snowblossom.1 and snowblossom.2.  More will be required as the network increases hashing power.  The network has already moved past snowblossom.0.
 
 Put the resulting files in the "snow" directory created by extracting the zip file above.
 
