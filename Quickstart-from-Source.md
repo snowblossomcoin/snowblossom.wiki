@@ -44,6 +44,10 @@ Generates new blocks.  Requires snow fields, which be either downloaded or gener
 
 ``` bazel-bin/SnowBlossomMiner miner.conf ```
 
+[Snow Field Torrents](https://snowblossom.org/snowfields/index.html)
+
+You can check the [Explorer](https://explorer.snowblossom.org/) to see which field is currently being used.
+
 ### Client
 
 Creates and manages a wallet.
