@@ -5,7 +5,7 @@
 
 ## Download Self-contained Zip file
 
-[snow-win-mainnet-launch.zip](https://snowblossom.org/releases/snow-win-mainnet-launch.zip)
+[Windows Releases](https://snowblossom.org/releases/windows/index.html)
 
 Extract that file.
 
