@@ -102,3 +102,4 @@ It has the normal things, of transactions going into blocks
 * Resilient peer-to-peer network
 * Decentralized design
 * Halfing-block reward over time
+* First Seen First Added [FSFA](https://www.yours.org/content/bitcoin-cash--bch--is-effectively-quantum-computing-attack-resistant-adbcd22b87b9)
