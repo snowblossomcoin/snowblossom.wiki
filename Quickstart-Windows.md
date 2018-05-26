@@ -48,3 +48,7 @@ https://github.com/fireduck64/duckutil/tree/master/src/lobstack
 that looks like:
   ** INFO: Mining rate: 46110.5/sec
 * When it finds a block, the client display should soon update with the block value.
+
+### To run in ram
+
+* Run miner-mem.bat.  You made need to edit miner-mem.bat to have enough ram for the current snow field plus some overhead.
