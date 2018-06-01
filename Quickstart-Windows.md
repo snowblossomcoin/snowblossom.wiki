@@ -1,6 +1,6 @@
 ## Install Java
 
-[Java SE Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+[Java SE JRE Download](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
 
 ## Download Self-contained Zip file
