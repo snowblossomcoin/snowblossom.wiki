@@ -14,7 +14,7 @@ Extract that file.
 You can let the miner binary build these automatically, but it does take some time so you may prefer to download them.
 https://snowblossom.org/snowfields/index.html
 
-To start with, you'll probably want snowblossom.1 and snowblossom.2.  More will be required as the network increases hashing power.  The network has already moved past snowblossom.0.
+If you look on the [Explorer](https://explorer.snowblossom.org/) you can see which field is currently active.
 
 Put the resulting files in the "snow" directory created by extracting the zip file above.
 
@@ -48,6 +48,8 @@ https://github.com/fireduck64/duckutil/tree/master/src/lobstack
 that looks like:
   ** INFO: Mining rate: 46110.5/sec
 * When it finds a block, the client display should soon update with the block value.
+
+Note: if you are generating the snow fields rather than downloading them, that can take a while.  Be patient.
 
 ### To run in ram
 
