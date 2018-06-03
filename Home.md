@@ -8,6 +8,7 @@ Snowblossom is a fresh take on cryptocurrency.
 * Simple
 * Scalable
 * Genuinely ASIC Resistant
+* Quantum Resistant
 * **and far more**
 
 
