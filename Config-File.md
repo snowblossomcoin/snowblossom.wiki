@@ -1,3 +1,4 @@
+```
 ##########
 # COMMON
 ##########
@@ -50,3 +51,4 @@ mine_to_wallet=wallets/mainnet
 
 # add a public comment to the blocks you mine
 #remark=
+```
