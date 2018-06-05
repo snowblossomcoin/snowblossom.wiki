@@ -5,9 +5,6 @@
 # the network to use (snowblossom/mainnet, teapot/testnet, spoon/regtest)
 network=snowblossom
 
-# build transaction index
-#tx_index=1
-
 # logging configuration
 #log_config_file=logging.conf
 
@@ -20,6 +17,9 @@ network=snowblossom
 # (rocksdb, lobstack)
 db_type=rocksdb
 db_path=node_db/mainnet
+
+# build transaction index
+#tx_index=1
 
 # mainnet=2338, testnet=2339
 service_port=2338
