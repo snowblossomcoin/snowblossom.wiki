@@ -3,9 +3,7 @@ The mining pool software is super alpha and has barely been tested.  I expect th
 It is missing very important features.
 
 * It does not save share state to disk, so on restart the state is all gone
-* It does not prune shares, ever.  so that means it isn't doing PPLNS right and will eventually run out of ram.
 * reporting to shackleton for stats
-* reporting hash rate
 * scaling share target with miner hash rate
 
 However, to run it:
