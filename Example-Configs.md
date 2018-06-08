@@ -1,0 +1,160 @@
+## Node
+```
+# Snowblossom Node Configuration File
+
+# the network to use
+# (snowblossom/mainnet, teapot/testnet, spoon/regtest)
+network=snowblossom
+
+# logging configuration
+#log_config_file=logging.conf
+
+# database
+# (rocksdb, lobstack)
+db_type=rocksdb
+db_path=node_db/mainnet
+
+# build transaction index
+#tx_index=1
+
+# defaults: mainnet=2338, testnet=2339
+service_port=2338
+```
+
+## Client
+```
+# Snowblossom Client Configuration File
+
+# the network to use
+# (snowblossom/mainnet, teapot/testnet, spoon/regtest)
+network=snowblossom
+
+# logging configuration
+#log_config_file=logging.conf
+
+# the node your client will query for balances
+node_host=localhost
+# defaults: mainnet=2338, testnet=2339
+#node_port=
+
+# wallet storage location (back this up!)
+wallet_path=./
+```
+
+## Miner
+```
+# Snowblossom Miner Configuration File
+
+# the network to use
+# (snowblossom/mainnet, teapot/testnet, spoon/regtest)
+network=snowblossom
+
+# logging configuration
+#log_config_file=logging.conf
+
+# the node to query for block templates
+node_host=localhost
+# defaults: mainnet=2338, testnet=2339
+#node_port=
+
+# location of "snow" fields for mining
+snow_path=snow
+
+# automatically generate mining snow files
+# CAUTION! INTENSIVE!  You may wish to torrent instead.
+# will greatly slowdown mining during
+# torrents: https://snowblossom.org/snowfields/index.html
+#auto_snow=true
+
+# pick an address (at random for now) from this wallet to mine to
+mine_to_wallet=./
+# or mine to address
+#mine_to_address=
+
+# number of cpu threads to commit to PoW
+#threads=8
+
+# add a public comment to the blocks you mine
+#remark=
+```
+
+## PoolMiner
+```
+# Snowblossom PoolMiner Configuration File
+
+# the network to use
+# (snowblossom/mainnet, teapot/testnet, spoon/regtest)
+network=snowblossom
+
+# logging configuration
+#log_config_file=logging.conf
+
+# the POOL to query for block templates
+pool_host=pool.snowblossom.cluelessperson.com
+# defaults: mainnet=23380
+#pool_port=
+
+# location of "snow" fields for mining
+snow_path=snow
+
+# automatically generate mining snow files
+# CAUTION! INTENSIVE!  You may wish to torrent instead.
+# will greatly slowdown mining during
+# torrents: https://snowblossom.org/snowfields/index.html
+#auto_snow=true
+
+# pick an address (at random for now) from this wallet to mine to
+mine_to_wallet=./
+# or mine to address
+#mine_to_address=
+
+# number of cpu threads to commit to PoW
+#threads=8
+
+# add a public comment to the blocks you mine
+#remark=
+```
+
+## Explorer (Shackleton)
+```
+# Snowblossom Explorer (Shackleton) Configuration File
+
+# the network to use
+# (snowblossom/mainnet, teapot/testnet, spoon/regtest)
+network=snowblossom
+
+# logging configuration
+#log_config_file=logging.conf
+
+# port to answer HTTP requests on
+port=8080
+
+# the node to query for data
+node_host=localhost
+# defaults: mainnet=2338, testnet=2339
+#node_port=
+```
+
+## Pool (MrPlow)
+```
+# Snowblossom MiningPool(MrPlow) Configuration File
+
+# logging configuration
+#log_config_file=logging.conf
+
+# the node to query for data
+node_host=localhost
+# defaults: mainnet=2338, testnet=2339
+#node_port=
+
+# database
+db_type=rocksdb
+db_path=pool_db/mainnet
+
+# pool fee
+# collect percentage of each block mined to your own address
+pool_fee=0.005
+pool_address=snow:y2tkf4r9sgvzetj0zqxnxeusgtex07e46gh75whg
+# donate another percentage of each block mined to fireduck
+pay_the_duck=0.01
+```
