@@ -157,4 +157,7 @@ pool_fee=0.005
 pool_address=snow:y2tkf4r9sgvzetj0zqxnxeusgtex07e46gh75whg
 # donate another percentage of each block mined to fireduck
 pay_the_duck=0.01
+
+# add a public comment to the blocks we mine
+#remark=
 ```
