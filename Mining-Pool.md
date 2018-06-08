@@ -2,7 +2,6 @@ The mining pool software is super alpha and has barely been tested.  I expect th
 
 It is missing very important features.
 
-* It does not save share state to disk, so on restart the state is all gone
 * reporting to shackleton for stats
 * scaling share target with miner hash rate
 
