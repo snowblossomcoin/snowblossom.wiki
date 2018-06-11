@@ -1,5 +1,5 @@
 ## Use the sidebar on the right to get started. ➜
-![forest2](https://i.imgur.com/xCZeWV6.jpg)
+[[images/forest2_small.jpg]]
 
 # Snowblossom Cryptocurrency
 
