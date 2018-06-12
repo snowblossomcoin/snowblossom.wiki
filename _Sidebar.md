@@ -1,5 +1,5 @@
-* [Home](Home.md)
-* [Features](2.-Features.md)
+* [**Home**](Home.md)
+* [**Features**](2.-Features.md)
 * [**Creators**](3.-Creators.md)
 * [**Community**](4.-Community.md)
 * [**Launch**](5.-Launch.md)
