@@ -5,7 +5,7 @@
 * **[[Launch]]**
 * **[[Quickstart|6.-Quickstart]]**
 * **[[User Guide]]**
-* **[[Config Files|Configs]]**
+* **[[Config Files|Config-Files]]**
 * **[[Mining Pools|Mining-Pools]]**
 * **[[Proposals]]**
 * **[[Future Plans|Future-Plans]]**
