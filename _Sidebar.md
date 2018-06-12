@@ -1,12 +1,13 @@
-* [**Home**](Home.md)
-* [**Features**](2.-Features.md)
-* [**Creators**](3.-Creators.md)
-* [**Community**](4.-Community.md)
-* [**Launch**](5.-Launch.md)
-* [**Quickstart**](6.-Quickstart.md)
-* [**User Guide**](7.-User-Guide.md)
-* [**Config Files**](8.-Configs.md)
-* [**Mining Pools**](9.-Mining-Pools.md)
-* [**Proposals**](10.-Proposals.md)
-* [**Future Plans**](Future-Plans.md)
-* [**Technical Design**](Technical-Design.md)
+* **[[Home|Home]]**
+* **[[Features|2.-Features]]**
+* **[[Features|2.-Features]]**
+* **[[Creators|3.-Creators]]**
+* **[[Community|4.-Community]]**
+* **[[Launch|5.-Launch]]**
+* **[[Quickstart|6.-Quickstart]]**
+* **[[User Guide|7.-User-Guide]]**
+* **[[Config Files|8.-Configs]]**
+* **[[Mining Pools|9.-Mining-Pools]]**
+* **[[Proposals|10.-Proposals]]**
+* **[[Future Plans|Future-Plans]]**
+* **[[Technical Design|Technical-Design]]**
