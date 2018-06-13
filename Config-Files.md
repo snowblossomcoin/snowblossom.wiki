@@ -172,5 +172,6 @@ pay_the_duck=0.01
 #vote_yes=1,2,3
 #vote_no=4
 
+# report mining rate data to file
 #report_path=report.txt
 ```
