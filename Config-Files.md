@@ -79,8 +79,8 @@ mine_to_wallet=./
 
 # vote on snowblossom improvement proposals
 # SIP1-Fix-Block-Reward-Halving-Time>
-#vote_yes=1
-#vote_no=1
+#vote_yes=1,2,3
+#vote_no=4
 ```
 
 ## PoolMiner
@@ -169,6 +169,6 @@ pay_the_duck=0.01
 
 # vote on snowblossom improvement proposals
 # SIP1-Fix-Block-Reward-Halving-Time>
-#vote_yes=1
-#vote_no=1
+#vote_yes=1,2,3
+#vote_no=4
 ```
