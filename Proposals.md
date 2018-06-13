@@ -9,8 +9,8 @@
     ```
 * You may vote for or against proposals such as:
     ```
-    vote_yes=1
-    vote_no=2
+    vote_yes=1,2,3
+    vote_no=4
     ```
 
 # Proposals
