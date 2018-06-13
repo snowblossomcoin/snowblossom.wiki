@@ -84,6 +84,7 @@ Since the nodes are designed to serve light clients, we've built the UTXO (Unspe
 
 ## Other Typical Features
 
+* Block Time Average of 10 minutes
 * Child-pays-for-parent (CPFP)
 * Transaction immutability
 * Double-spend protection
