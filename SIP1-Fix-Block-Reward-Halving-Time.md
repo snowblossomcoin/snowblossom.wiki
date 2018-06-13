@@ -4,8 +4,8 @@
 </div>
 <h3>Summary</h3
 
-* In testing, the block reward halving time was set to *1* instead of the expected *4* years.
-* This results in a total possible supply of *5,256,000* instead of the expected *21,024,000*
+* In testing, the block reward halving time was set to **1** instead of the expected **4** years.
+* This results in a total possible supply of **5,256,000** instead of the expected **21,024,000**
 
 <h3>Motivation</h3>
 
