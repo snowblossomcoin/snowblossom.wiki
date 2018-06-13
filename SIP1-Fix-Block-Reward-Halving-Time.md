@@ -6,6 +6,7 @@
 
 * [In testing, the block reward halving time was set to **1** instead of the expected **4** years.](https://github.com/snowblossomcoin/snowblossom/blob/6291ef1738b5b345013a21b38b2b566eb1e3297d/lib/src/PowUtil.java#L178-L193)
 * This results in a total possible supply of **5,256,000** instead of the expected **21,024,000**
+* We intend to set it correctly to **4** years, resulting in an expected **21,024,000** cap.
 
 <h3>Motivation</h3>
 
