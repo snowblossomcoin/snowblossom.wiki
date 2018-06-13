@@ -171,4 +171,6 @@ pay_the_duck=0.01
 # SIP1-Fix-Block-Reward-Halving-Time>
 #vote_yes=1,2,3
 #vote_no=4
+
+#report_path=report.txt
 ```
