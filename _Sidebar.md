@@ -6,6 +6,7 @@
 * **[[Launch]]**
 
 **Get Started**
+* **[[FAQ]]**
 * **[[Quickstart]]**
 * **[[User Guide]]**
 * **[[Config Files|Config-Files]]**
