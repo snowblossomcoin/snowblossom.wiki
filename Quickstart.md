@@ -11,7 +11,7 @@
 
 MINING
 
-5. [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the **snow** directory. Eg. `snow/snowblossom.N/*`
+5. [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory. Eg. `snow/snowblossom.N/*`
     * You must maintain **the** current snowfield as difficulty increases.
 6. Run **miner.bat**, **miner-mem.bat**, or **miner-pool.bat**
 
@@ -26,5 +26,5 @@ MINING
 
 MINING
 
-5. [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the **snow** directory. Eg. `snow/snowblossom.N/*`
+5. [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory. Eg. `snow/snowblossom.N/*`
 8. Run **miner.sh** (future)
