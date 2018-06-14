@@ -1,13 +1,19 @@
-### Information
+**Information**<br>
 * **[[Home]]**
 * **[[Features]]**
 * **[[Creators]]**
 * **[[Community]]**
 * **[[Launch]]**
-* **[[Quickstart|6.-Quickstart]]**
+
+**Get Started**
+* **[[Quickstart]]**
+    * **[[Windows]]**
+    * **[[Linux]]**
 * **[[User Guide]]**
 * **[[Config Files|Config-Files]]**
 * **[[Mining Pools|Mining-Pools]]**
+
+**Further**
 * **[[Proposals]]**
 * **[[Future Plans|Future-Plans]]**
 * **[[Technical Design|Technical-Design]]**
