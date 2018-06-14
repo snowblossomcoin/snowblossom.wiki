@@ -1,4 +1,4 @@
-**Information**<br>
+**Information**
 * **[[Home]]**
 * **[[Features]]**
 * **[[Creators]]**
