@@ -25,6 +25,5 @@ pool_host=snowplough.kekku.li
 #### To be added to this list, privately message cluelessperson
 
 * Pools will be added in order of discovery
-* I am available on all community channels
-* I need your **pool name, fee, host** in the format above
+* Each entry must maintain the same format
 * Misleading information will be permanently marked/removed
