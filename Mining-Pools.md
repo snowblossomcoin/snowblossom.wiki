@@ -19,11 +19,3 @@ pool_host=snowday.fun
 #fee 0.5%
 pool_host=snowplough.kekku.li
 ```
-
----
-
-#### To be added to this list, privately message cluelessperson
-
-* Pools will be added in order of discovery
-* Each entry must maintain the same format
-* Misleading information will be permanently marked/removed
