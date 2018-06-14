@@ -1,7 +1,3 @@
-## User Guide - Running Snowblossom
-
-### [[Config files are explained here|Config Files]]
-
 There are two methods:
 
 * Run standalone release jars `java -jar <MODULE>_deploy.jar <config>`
