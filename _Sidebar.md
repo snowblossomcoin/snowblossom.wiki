@@ -15,3 +15,4 @@
 * **[[Proposals]]**
 * **[[Future Plans|Future-Plans]]**
 * **[[Technical Design|Technical-Design]]**
+* **[[Install from Source]]**
