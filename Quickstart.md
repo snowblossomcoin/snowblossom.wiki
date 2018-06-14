@@ -17,7 +17,7 @@ MINING
 # ~~Linux~~ (future)
 
 1. Install OpenJDK 8+ `sudo apt-get install openjdk-8-jdk`
-2. [Download the latest release](https://github.com/snowblossomcoin/snowblossom/releases)
+2. Download the latest release from [snowblossom.org](https://snowblossom.org/releases/windows/index.html) or ~~[Github](https://github.com/snowblossomcoin/snowblossom/releases)~~(future)
 3. Run **node.sh** and allow to sync (future)
 4. Run **client.sh** (future) and share your *snow:address*
 
