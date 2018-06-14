@@ -1,9 +1,7 @@
 # Windows
 
 1. [Install Java 1.8+](https://java.com/en/download/)
-2. Download the latest release
-    * [Snowblossom.org](https://snowblossom.org/releases/windows/index.html)
-    * ~~[Github](https://github.com/snowblossomcoin/snowblossom/releases)~~(future)
+2. Download the latest release from [snowblossom.org](https://snowblossom.org/releases/windows/index.html) or ~~[Github](https://github.com/snowblossomcoin/snowblossom/releases)~~(future)
 3. Run **node.bat** and allow to sync
     * **Note**: Windows sometimes requires you set `db_type=lobstack` in the node.conf [ISSUE](https://github.com/snowblossomcoin/snowblossom/issues/32)
 4. Run **client.bat** and share your *snow:address*
