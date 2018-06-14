@@ -1,6 +1,10 @@
-Snowblossom is exploding!  Barely started and so many people have joined that we've skyrocketed in difficulty!  As a result, we've developed mining pool software to smooth competition.
+Snowblossom's mining community grows and some band together to share reward.  We've ready made pool implementations and even designed coinbases to allow [immediate payouts](https://explorer.snowblossom.org/?search=000000000439432c1ad150d37c26b3f4384e0ffe090f04b05a51797567466c41)
 
-To join a pool, adjust your config file and run `PoolMiner` instead of `SnowBlossomMiner`
+To start!
+
+1. Choose a pool from below.
+2. Modify your **pool-miner.conf** and set `pool_host=`
+3. Run the **PoolMiner**
 
 ## Known Pools
 
