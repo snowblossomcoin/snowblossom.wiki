@@ -1,7 +1,5 @@
 Snowblossom's mining community grows and some band together to share reward.  We've ready made pool implementations and even designed coinbases to allow [immediate payouts](https://explorer.snowblossom.org/?search=000000000439432c1ad150d37c26b3f4384e0ffe090f04b05a51797567466c41)
 
-To start!
-
 1. Choose a pool from below.
 2. Modify your **pool-miner.conf** and set `pool_host=`
 3. Run the **PoolMiner**
