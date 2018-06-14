@@ -7,8 +7,6 @@
 
 **Get Started**
 * **[[Quickstart]]**
-    * **[[Windows]]**
-    * **[[Linux]]**
 * **[[User Guide]]**
 * **[[Config Files|Config-Files]]**
 * **[[Mining Pools|Mining-Pools]]**
