@@ -1,27 +1,20 @@
-# Windows
+## 1. Install Java
+* Windows: [Install Java 1.8+](https://java.com/en/download/) **(64 Bit)**
+* Linux: `sudo apt-get install openjdk-8-jdk`
 
-1. [Install Java 1.8+](https://java.com/en/download/)
-2. Download the latest release from [snowblossom.org](https://snowblossom.org/releases/windows/index.html) or ~~[Github](https://github.com/snowblossomcoin/snowblossom/releases)~~(future)
-3. Run **node.bat** and allow to sync
-    * **Note**: Windows sometimes requires you set `db_type=lobstack` in the node.conf [ISSUE](https://github.com/snowblossomcoin/snowblossom/issues/32)
-4. Run **client.bat** and share your *snow:address*
+## 2. Download
 
-MINING
+* [Download the latest release zip](https://github.com/snowblossomcoin/snowblossom/releases)
 
-5. [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory. Eg. `snow/snowblossom.N/*`
-    * You must maintain **the** current snowfield as difficulty increases.
-6. Run **miner.bat**
 
-***
+## 2. Run
 
-# ~~Linux~~ (future)
+1. Run the **Node** - *this connects to the network*
+2. Run the **Client** - *generate your wallet and share your payment address!*
 
-1. Install OpenJDK 8+ `sudo apt-get install openjdk-8-jdk`
-2. Download the latest release from [snowblossom.org](https://snowblossom.org/releases/windows/index.html) or ~~[Github](https://github.com/snowblossomcoin/snowblossom/releases)~~(future)
-3. Run **node.sh** and allow to sync
-4. Run **client.sh** and share your *snow:address*
+## 3. Mining
 
-MINING
-
-5. [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory. Eg. `snow/snowblossom.N/*`
-8. Run **miner.sh**
+1. Mining requires the current **mining field**, no exceptions.
+    * [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory.
+    * Ex. `snow/snowblossom.N/*`
+2. Run the **Miner**
