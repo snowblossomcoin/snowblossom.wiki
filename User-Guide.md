@@ -1,61 +1,29 @@
-There are two methods:
-
-* Run standalone release jars `java -jar <MODULE>_deploy.jar <config>`
-* Run built from source  `bazel-bin/<MODULE> <config>`
 
 
+## Config Files
 
-### Node (SnowBlossomNode)
-Stores the blockchain and acts as a P2P Node
+  * Each component uses a config file - [[Example Configs|Config Files]]
+  * By default, they're located in `configs/`
 
-```
-bazel-bin/SnowBlossomNode node.conf
-java -jar SnowBlossomNode_deploy.jar node.conf
-```
+---
 
-### Client
+## Node
 
-Manages wallet, addresses, and keys.
+Nodes store the blockchain and work with clients and miners.
 
-Requires: Node
+* Your node should always be running
+* Everything else relies on your node
+* You can configure 1 node, and modify your configs to connect there.
 
-```
-bazel-bin/SnowBlossomClient client.conf`
-bazel-bin/SnowBlossomClient client.conf send <amount> <address>
+---
 
-java -jar SnowBlossomClient_deploy.jar client.conf
-java -jar SnowblossomClient_deploy.jar client.conf send <amount> <address>
-```
+## Client
 
-### Miner
-Requires: Node, Local current snowfield in `snow/`
+Manage your wallet, addresses and keys.  **BACK UP YOUR WALLET**
 
-```
-bazel-bin/SnowBlossomMiner miner.conf
-java -jar SnowBlossomMiner_deploy.jar miner.conf
-```
 
-### PoolMiner
-Requires: Pool(MrPlow)
+#### Sending
 
-The current snowfield MUST be made present in `snow/`
-```
-bazel-bin/PoolMiner pool-miner.conf
-java -jar PoolMiner_deploy.jar pool-miner.conf
-```
-
-### Pool (MrPlow)
-Requires: Node, set `pool_host=` in pool.conf
-
-```
-bazel-bin/MrPlow pool.conf
-java -jar MrPlow_deploy.jar pool.conf
-```
-
-### Explorer (Shackleton)
-Requires: Node
-
-```
-bazel-bin/Shackleton explorer.conf
-java -jar Shackleton_deploy.jar explorer.conf
-```
+Open a terminal, or run **cmd-here.bat** and type:
+  * Windows: `client.bat send <amount> <snow:address>`
+  * Linux:   `client.sh send <amount> <snow:address>`
