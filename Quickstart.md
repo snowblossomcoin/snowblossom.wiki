@@ -12,6 +12,8 @@
 1. Run the **Node** - *this connects to the network*
 2. Run the **Client** - *generate your wallet and share your payment address!*
 
+---
+
 ## Mining
 
 1. Mining requires the current **mining field**, no exceptions.
