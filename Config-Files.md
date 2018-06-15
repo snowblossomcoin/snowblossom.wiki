@@ -81,6 +81,9 @@ mine_to_wallet=./
 # SIP1-Fix-Block-Reward-Halving-Time>
 #vote_yes=1,2,3
 #vote_no=4
+
+# load  snowfield into ram (windows)
+#memfield=true
 ```
 
 ## PoolMiner
