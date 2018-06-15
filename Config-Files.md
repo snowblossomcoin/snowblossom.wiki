@@ -122,6 +122,10 @@ mine_to_wallet=./
 
 # add a public comment to the blocks you mine
 #remark=
+
+# load  snowfield into ram
+#memfield=true
+
 ```
 
 ## Explorer (Shackleton)
