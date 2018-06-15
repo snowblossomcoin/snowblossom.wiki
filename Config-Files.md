@@ -38,7 +38,7 @@ node_host=localhost
 #node_port=
 
 # wallet storage location (back this up!)
-wallet_path=./
+wallet_path=wallets
 ```
 
 ## Miner
