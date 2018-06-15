@@ -7,12 +7,12 @@
 * [Download the latest release zip](https://github.com/snowblossomcoin/snowblossom/releases)
 
 
-## 2. Run
+## 3. Run
 
 1. Run the **Node** - *this connects to the network*
 2. Run the **Client** - *generate your wallet and share your payment address!*
 
-## 3. Mining
+## Mining
 
 1. Mining requires the current **mining field**, no exceptions.
     * [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory.
