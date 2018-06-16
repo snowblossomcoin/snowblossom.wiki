@@ -14,6 +14,6 @@
     ```
 
 # Proposals
-| Proposal | Condition | Block Determined |
-|-|-|-|
-| [[SIP1-Fix-Block-Reward-Halving-Time]] | 1000 blocks, \>25% voting and \>50% agreement ||
+| ID | Proposal | Condition | Block Determined |
+|-|-|-|-|
+| 1 | [[SIP1-Fix-Block-Reward-Halving-Time]] | 1000 blocks, \>25% voting and \>50% agreement ||
