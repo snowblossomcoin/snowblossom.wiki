@@ -1,4 +1,4 @@
-* node change default database location
+* node change default database location, NOTE may cause resync for users
 * deployment refactor (identical deployment for windows AND linux)
 * proposal passed - [[SIP1 Fix Block Reward Halving Time|SIP1-Fix-Block-Reward-Halving-Time]]
 
