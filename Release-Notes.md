@@ -1,4 +1,4 @@
-* Change default database location for Node (NOTE: will cause your node to resync the entire blockchain)
+* node change default database location, will cause resync for unsuspecting users
 * deployment refactor (identical deployment for windows AND linux)
 * proposal passed - [[SIP1 Fix Block Reward Halving Time|SIP1-Fix-Block-Reward-Halving-Time]]
 
