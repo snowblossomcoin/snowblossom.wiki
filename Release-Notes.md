@@ -26,7 +26,7 @@
 * code improvements
 * explorer improvements
 
-### <1.0.2
+### < 1.0.2
 
 * memfield (ram based mining)
 * miner reports mining metrics
