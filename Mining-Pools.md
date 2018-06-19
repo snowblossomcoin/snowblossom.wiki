@@ -17,3 +17,9 @@ pool_host=snowday.fun
 #fee 0.5%
 pool_host=snowplough.kekku.li
 ```
+
+```
+#PROTOPOOL
+#fee 3% (1% donation to fireduck, %2 to pool operator)
+pool_host=snow.protopool.io
+```
