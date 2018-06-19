@@ -24,3 +24,5 @@
 ## Linux (Debian, Ubuntu)
 
 [We've made some updated deployment scripts here](https://github.com/snowblossomcoin/snowblossom/tree/master/example/scripts)
+
+Make certain you check your wallet and node directories in the new configs!!!
