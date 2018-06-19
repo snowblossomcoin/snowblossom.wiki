@@ -20,3 +20,7 @@
     * [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory.
     * Ex. `snow/snowblossom.N/*`
 2. Run the **Miner**
+
+## Linux (Debian, Ubuntu)
+
+[We've made some updated deployment scripts here](https://github.com/snowblossomcoin/snowblossom/tree/master/example/scripts)
