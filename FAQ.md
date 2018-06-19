@@ -27,7 +27,7 @@
 
 * #### Snowfield?
     * Miners are **required** to have the latest or greater snowfield.
-    * Determine the current one by checking the `activated_field` here: (https://explorer.snowblossom.org/)
+    * [Determine the current **activated_field**](https://explorer.snowblossom.org/)
     * It is suggested you [download/torrent](https://snowblossom.org/snowfields/index.html) the current field
     * You may slowly generate it by setting `autosnow=true` in your `miner.conf`
     * the path looks like `snowblossom_home/snow/snowblossom.#/*`
