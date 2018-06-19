@@ -1,29 +1,39 @@
-### Node - RocksDB Error
+# Basics
+* #### Total supply
+    * The supply starts at 50 per block, halving every 4 years.
+    * Giving us about 21 Million total capacity.
 
-Edit `configs/node.conf` and set `db_type=lobstack` - 
+* #### Proof of Work 
+    We use a custom POW based on IO.  See [Technical-Design]
+
+* #### "Illegal Reflective" or "Protobuf Unsafe" errors
+    Ignore for now. - [[Issue|https://github.com/snowblossomcoin/snowblossom/issues/37]]
+
+# Node
+* #### Do I have to run a node?
+   
+* #### RocksDB Error
+    Edit `configs/node.conf` and set `db_type=lobstack` - 
  [[Issue|https://github.com/snowblossomcoin/snowblossom/issues/32]]
 
-### "Illegal reflective" or "Protobuf Unsafe" Errors
+* #### Block too far into the Future
+    Make sure your clock is correct.
 
-Ignore for now. - [[Issue|https://github.com/snowblossomcoin/snowblossom/issues/37]]
+# Client 
+* #### IO Exception
+    Make sure the node is running.
 
-### Miner - Directory Not Present
+# Mining 
 
-* Get `activated_field` number from https://explorer.snowblossom.org/
-* Make sure it's downloaded to your snow folder, eg `snow/snowfield.#/`
+* #### Snowfield?
+    * Miners are **required** to have the latest or greater snowfield.
+    * Determine the current one by checking the `activated_field` here: (https://explorer.snowblossom.org/)
+    * It is suggested you [download/torrent](https://snowblossom.org/snowfields/index.html) the current field
+    * You may slowly generate it by setting `autosnow=true` in your `miner.conf`
+    * the path looks like `snowblossom_home/snow/snowblossom.#/*`
 
-### Miner - We seem to be stalled
+* #### Directory Not Present
+    Make sure the you have the snowfield in place.
 
-Make sure the **Node** is running
-
-## Client - io exception
-
-Make sure the **Node** is running
-
-## Node - Block too Far into the Future
-
-Check that your clock is correct.
-
-## Miner - Is GPU mining possible?
-
-Not really.  This is block io based.
+* #### GPU mining possible?
+   Since the POW is IO based, it's hard to say exactly if this will ever be feasible.  For now, no.
