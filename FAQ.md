@@ -24,7 +24,7 @@
 * #### IO Exception
     Make sure the node is running.
 
-# Mining 
+# Miner 
 
 * #### Snowfield?
     * Miners are **required** to have the latest or greater snowfield.
@@ -37,4 +37,9 @@
     Make sure the you have the snowfield in place.
 
 * #### GPU mining possible?
-   Since the POW is IO based, it's hard to say exactly if this will ever be feasible.  For now, no.
+    Since the POW is IO based, it's hard to say exactly if this will ever be feasible.  For now, no.
+
+* #### When will the mining field change?
+    * The snowfield increases each time the average difficulty doubles.
+    * The difficulty may drop again, but the activated snowfield is permanent.
+    * [Here, you may review the code that determines the exact difficulties for each activation](https://github.com/snowblossomcoin/snowblossom/blob/master/lib/src/NetworkParamsProd.java#L30-L41)
