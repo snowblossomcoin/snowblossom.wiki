@@ -4,7 +4,7 @@ Snowblossom is written in a hopefully straightforward fashion so that anyone cou
 
 ## ASIC Resistance via IO Based Proof of Work
 
-ASICs or "Application Specific Integrated Circuits" are super powerful processors made for doing **one** thing, _very_ _very_ fast.  In other cryptocurrencies, these specially created chips have created severe problems with **miner centralization**, and as a result, threatens bitcoin's censorship resistance, scaling, and more.
+ASICs or "Application Specific Integrated Circuits" are super powerful processors made for doing **one** thing, _very_ _very_ fast.  In other cryptocurrencies, these specially created chips have created severe problems with **miner centralization**, and as a result, threatens their censorship resistance, scaling, and more.
 
 **With OTHER cryptocurrency mining**
 
