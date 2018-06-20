@@ -11,6 +11,7 @@
 
 # Node
 * #### Do I have to run a node?
+    It's highly suggested and relatively easy.  Everything relies on them, although the clients and miners are light and can connect to any node.
    
 * #### RocksDB Error
     Edit `configs/node.conf` and set `db_type=lobstack` - 
