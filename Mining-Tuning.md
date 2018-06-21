@@ -15,3 +15,14 @@ Also, the 6 snowblossom PoW reads are sequential.  What it is really doing is:
 So each thread has to wait for IO to return to do some hashing to find out what the next read location is.  So to really saturate a fast IO bus you need a bunch of threads.  Way more than CPU cores.  Play around with it.
 
 For example, to saturate my Intel 750 NVME I had to go to 128 threads.
+
+## Tuning Parameters
+
+* memfield=(true|false)
+  Cache entire field in memory.  Does it as needed so takes some time to warm up.
+* threads= (some number)
+* memfield_precache_gb = (some number)
+  Caches this many GBs in memory, at startup.
+* min_depth_to_disk=(0 to 6)
+  Only goes to disk rather than memory is we are already N passes into the PoW.  So 6 means memory mining only, even with partial field.  A lower number means only go to disk if we got that far without disk.  It gets weird.  Give it a try.  Only in fastfail branch.
+
