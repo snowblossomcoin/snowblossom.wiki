@@ -9,7 +9,7 @@ Snowblossom's mining community grows and some band together to share reward.  We
 ```
 #SNOWDAY
 #fee 1.5% (1% donation to fireduck, 0.5% to clueless as pool operator)
-pool_host=snowday.fun
+pool_host=snowday.fun,backup.snowday.fun
 ```
 
 ```
