@@ -20,6 +20,11 @@ The fix is fairly simple, it is to add a weighting to the work sum such that hig
 
 Working branch for this is [sip2](https://github.com/snowblossomcoin/snowblossom/tree/sip2)
 
+# Questions
+
+Should it be 4x or higher?  The higher it is, the harder this attack is.  However, if it is very high then someone can go back to when the network got near but did not enter a new field and make a few blocks into the new field and reorg into that.  If we do 4x for example, they could do that with 1/4 the hash power of the full network, but would have to maintain 1/4 the hash power on the higher field, which will probably be a challenge.
+
+
 # Voting
 
 * Passes when 1000 blocks pass containing 25% voting and >50% agreement
