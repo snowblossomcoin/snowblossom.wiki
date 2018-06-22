@@ -23,3 +23,9 @@ pool_host=snowplough.kekku.li
 #fee 3% (1% donation to fireduck, %2 to pool operator)
 pool_host=snow.protopool.io
 ```
+
+```
+#VAUXHALL
+#fee 1%
+pool_host=snow.vauxhall.io
+```
