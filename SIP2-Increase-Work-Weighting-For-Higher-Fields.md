@@ -33,11 +33,13 @@ Since nodes don't have to actually agree on what the worksum is, nodes can updat
 * Passes when 1000 blocks pass containing 25% voting and >50% agreement
 * Pools will represent their miners.
 * Set in your miner or pool configuration file either
-    * vote_yes=2
-    * vote_no=2
+    * `vote_yes=2`
+    * `vote_no=2`
 
 # Sponsors
 
 * Joseph Gleason - Fireduck (slack) - fireduck64 (github)
+* Zachary Coon - Clueless (slack) - cluelessperson (github)
+
 
 
