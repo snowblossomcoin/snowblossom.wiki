@@ -18,6 +18,8 @@ The fix is fairly simple, it is to add a weighting to the work sum such that hig
 
 # Code
 
+Working branch for this is [sip2](https://github.com/snowblossomcoin/snowblossom/tree/sip2)
+
 # Voting
 
 * Passes when 1000 blocks pass containing 25% voting and >50% agreement
