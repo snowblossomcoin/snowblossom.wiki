@@ -4,6 +4,7 @@
 * **[[Creators]]**
 * **[[Community]]**
 * **[[Launch]]**
+* **[[Release Notes]]**
 
 **Get Started**
 * **[[FAQ]]**
