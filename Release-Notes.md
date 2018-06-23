@@ -1,5 +1,8 @@
+* general minor improvements
+
+###  1.0.8
 * node change default database location, NOTE may cause resync for users
-* deployment refactor (identical deployment for windows AND linux)
+* global deployment refactor (identical deployment for windows AND linux)
 * proposal passed - [[SIP1 Fix Block Reward Halving Time|SIP1-Fix-Block-Reward-Halving-Time]]
 
 ### 1.0.7
