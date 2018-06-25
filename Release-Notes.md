@@ -1,4 +1,7 @@
-* general minor improvements
+ * explorer improvements, address history, search block index
+
+### 1.1.2
+* implemented SIP1
 
 ###  1.0.8
 * node change default database location, NOTE may cause resync for users
