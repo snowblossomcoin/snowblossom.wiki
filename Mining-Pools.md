@@ -6,6 +6,8 @@ As Snowblossom's mining community grows some band together to reap rewards!  We 
 
 ## Known Pools
 
+Contact clueless to be added.
+
 ```
 #SNOWDAY
 #fee 1.5% (1% donation to fireduck, 0.5% to clueless as pool operator)
