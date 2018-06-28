@@ -33,8 +33,8 @@
     * You may slowly generate it by setting `autosnow=true` in your `miner.conf`
     * the path looks like `snowblossom_home/snow/snowblossom.#/*`
 
-* ### Can I mine in RAM?
-    * You must have enough ram
+* #### Can I mine in RAM?
+    * You must have enough ram for the current field + OS
     * Windows likely requires `memfield=True`
     * Linux will automatically load files into ram
 
