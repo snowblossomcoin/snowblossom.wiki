@@ -46,6 +46,13 @@ snow_path=/var/ssd_a,/var/ssd_b
 threads=64,64
 ```
 
+#### Small SSD, then HDD
+
+```
+snow_path=/dev/shm/snow,/var/ssd,/var/hdd
+threads=256,64,64
+```
+
 
 ## Time shifted multisig
 
