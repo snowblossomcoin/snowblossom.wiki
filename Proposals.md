@@ -17,4 +17,4 @@
 | ID | Proposal | Condition | Verdict |
 |-|-|-|-|
 | 1 | [[SIP1-Fix-Block-Reward-Halving-Time]] | 1000 blocks, \>25% voting and \>50% agreement | PASSED |
-| 2 | [[SIP2-Increase-Work-Weighting-For-Higher-Fields]] | 1000 blocks, \>25% voting and \>50% agreement | Pending |
+| 2 | [[SIP2-Increase-Work-Weighting-For-Higher-Fields]] | 1000 blocks, \>25% voting and \>50% agreement | PASSED 7289 |
