@@ -4,7 +4,7 @@
     * Giving us about 21 Million total capacity.
 
 * #### Proof of Work 
-    We use a custom POW based on IO.  See [Technical-Design]
+    We use a custom POW based on IO.  See [[Technical-Design]]
 
 * #### "Illegal Reflective" or "Protobuf Unsafe" errors
     Ignore for now. - [[Issue|https://github.com/snowblossomcoin/snowblossom/issues/37]]
