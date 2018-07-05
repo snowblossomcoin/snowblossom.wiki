@@ -1,4 +1,6 @@
- * explorer improvements, address history, search block index
+### 1.2.0
+* new experimental distributed miner "arktika"
+* explorer improvements: address history, search by block index
 
 ### 1.1.2
 * implemented SIP1
