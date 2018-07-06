@@ -70,3 +70,8 @@ No one knows.
 ## Should I run threads on my memory servers or leave them alone?
 
 No one knows.  Happy discovery.
+
+## When I start up some nodes talking to other nodes it just streams errors until the other node is up?
+
+Ride the snake!  It should settle out once everyone is up.  Should be no errors then.
+
