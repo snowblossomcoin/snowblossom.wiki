@@ -58,3 +58,15 @@ So the key is that for a local block device (or in fact memory) even though snow
 For example, lets say we have a memory server on a regular gigabit Ethernet network and a cpu worker that can hash at 1MH/s.  The worker asks for 1e6 * 6 * 16 bytes of data every second, 96MB/s.  That just about maxes out the network.  However, to server that the server side has to read 1e6 * 6 * 4096 = 24576 MB/s.
 
 So this way even our modest network can help saturate the memory bus with IO even if we can't cram all the memory and CPUs on one motherboard.
+
+## Interesting Configurations
+
+* Nodes that can't fit the whole field in ram hosting parts each and then using each other.  Maybe also some workers that use them. See https://github.com/snowblossomcoin/snowblossom/tree/master/example/arktika with node1-3 and worker.
+
+## But how many threads and stuff should I use?
+
+No one knows.
+
+## Should I run threads on my memory servers or leave them alone?
+
+No one knows.  Happy discovery.
