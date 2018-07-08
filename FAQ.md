@@ -48,3 +48,6 @@
     * The snowfield increases each time the average difficulty doubles.
     * The difficulty may drop again, but the activated snowfield is permanent.
     * [Here, you may review the code that determines the exact difficulties for each activation](https://github.com/snowblossomcoin/snowblossom/blob/master/lib/src/NetworkParamsProd.java#L30-L41)
+
+# Network Diagram
+[[images/modules.png]]
