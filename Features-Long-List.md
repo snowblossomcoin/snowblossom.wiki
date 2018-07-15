@@ -16,3 +16,5 @@
 * ready made explorer, miner, pool, client, node software
 * extremely portable protobuf and grpc based protocol
 * extremely portable java implentations
+* client keeps pool of unused addresses
+* client auto consolidates multiple wallets
