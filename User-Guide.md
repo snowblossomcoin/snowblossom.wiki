@@ -79,9 +79,8 @@ Unison, rsync, dropbox, etc.  (Just don't do rsync --delete)
 * getfresh \[mark_used\] \[generate_now\] - Get an unused address.  
   * If mark_used is true, the returned address will be marked as used so it won't get given out or used as change.
   * If generate now is true, then a completely new address will be generated right now rather than one from the keypool.
-
-
-
+* export <file> - export wallet to a json file
+* import <file> - import json file, merge into wallet
 
 ## Sending
 
