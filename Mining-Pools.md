@@ -37,3 +37,9 @@ pool_host=snow.vauxhall.io
 #fee 0.6% (0.5% donation to fireduck, 0.1% to operator fydel)
 pool_host=snowblossom.hamster.science
 ```
+
+```
+#findsnow.org
+#fee 0.68% to operator allstar
+pool_host=findsnow.org
+```
