@@ -39,7 +39,7 @@ pool_host=snowblossom.hamster.science
 ```
 
 ```
-#findsnow.org
+#FINDSNOW.ORG
 #fee 0.68% to operator allstar
 pool_host=findsnow.org
 ```
