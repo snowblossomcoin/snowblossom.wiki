@@ -49,6 +49,42 @@ curl -d '{ "jsonrpc": "2.0", "method":"getfoundblocks", "id":"whatever"}' http:/
 }
 ```
 
+
+* getstats - returns a variety of current statistics
+```
+curl -d '{ "jsonrpc": "2.0", "method":"getstats", "id":"whatever"}' http://localhost:13331/ | jq .
+
+
+{
+  "result": {
+    "found_blocks": 7,
+    "share_map": {
+      "snowtest:czq7040pjz97vt3smu5maz594juw033duaf4v6yu": 22
+    },
+    "rates": {
+      "total": {
+        "60000": 69905.06666666667,
+        "300000": 13981.013333333334,
+        "900000": 4660.337777777778,
+        "3600000": 1165.0844444444444
+      },
+      "miners": {
+        "snowtest:czq7040pjz97vt3smu5maz594juw033duaf4v6yu": {
+          "60000": 69905.06666666667,
+          "300000": 13981.013333333334,
+          "900000": 4660.337777777778,
+          "3600000": 1165.0844444444444
+        }
+      }
+    },
+    "connections": 1
+  },
+  "id": "whatever",
+  "jsonrpc": "2.0"
+}
+
+```
+
  
 # Mining Client 
  
