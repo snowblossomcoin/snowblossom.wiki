@@ -43,3 +43,9 @@ pool_host=snowblossom.hamster.science
 #fee 0.68% to operator allstar
 pool_host=findsnow.org
 ```
+
+```
+#SNOW.CNPOOL.VIP
+#fee 0.66%
+pool_host=snow.cnpool.vip
+```
