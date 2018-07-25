@@ -75,7 +75,8 @@ returns number of found blocks and lists them, most recent first
 
 ```
 curl -d '{ "jsonrpc": "2.0", "method":"getfoundblocks", "id":"whatever"}' http://localhost:13331/
-
+```
+```
 {
   "result": {
     "found_blocks": 6,
@@ -98,7 +99,8 @@ curl -d '{ "jsonrpc": "2.0", "method":"getfoundblocks", "id":"whatever"}' http:/
 returns a variety of current statistics
 ```
 curl -d '{ "jsonrpc": "2.0", "method":"getstats", "id":"whatever"}' http://localhost:13331/ | jq .
-
+```
+```
 
 {
   "result": {
