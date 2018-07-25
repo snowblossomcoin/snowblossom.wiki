@@ -16,5 +16,8 @@
 **Further**
 * **[[Proposals]]**
 * **[[Future Plans|Future-Plans]]**
-* **[[Technical Design|Technical-Design]]**
+
+**Developers**
 * **[[Install from Source]]**
+* **[[Technical Design|Technical-Design]]**
+* **[[Client JSON RPC|JSON-RPC-Commands]
