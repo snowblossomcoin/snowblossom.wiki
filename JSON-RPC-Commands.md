@@ -5,8 +5,8 @@ Turn on rpcserver by running the client with the command 'rpcserver'.  This is d
 ## getfresh
 
 Gets a fresh address.  Optional parameters:
-* mark_used - if true, mark this address as used so it will not be used as change or returned by other getfresh calls.
-* generate_now - rather than using the unused key pool, generate a new address to use
+* mark_used -  (default: false) if true, mark this address as used so it will not be used as change or returned by other getfresh calls.
+* generate_now -  (default: false) rather than using the unused key pool, generate a new address to use
 
 ```
 curl -d '{ "jsonrpc": "2.0", "method":"getfresh", "id":"getfresh", "params": { "mark_used": true, "generate_now": true }}' http://cows:two@localhost:11323/
@@ -46,6 +46,11 @@ curl -d '{ "jsonrpc": "2.0", "method":"balance", "id":"balance"}' http://cows:tw
 ```
 
 ## send
+
+Send snow.
+* broadcast - (default: true) broadcast transaction on network
+* to - map of addresses to values to send snow to
+* fee - fee to use, if not set use default recommended fee
 
 ```
 curl -d '{ "jsonrpc": "2.0", "method":"send", "id":"send_test", "params": { "broadcast": true, "to": {"snowtest:j4hl7axx24yy9m3pfmag3a3jn26f20rwz3u9jhr9": 25.0, "snowtest:u4wmy9c8n56vd9285srvd4928ewm0urru2g7va2m": 50.0 }}}' http://cows:two@localhost:11323/
