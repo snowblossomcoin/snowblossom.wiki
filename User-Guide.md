@@ -81,7 +81,7 @@ Unison, rsync, dropbox, etc.  (Just don't do rsync --delete)
   * If generate now is true, then a completely new address will be generated right now rather than one from the keypool.
 * export <file> - export wallet to a json file
 * import <file> - import json file, merge into wallet
-* rpcserver - start up an HTTP json rpc server.  This is done as an explicit command as a security feature to avoid starting one accidentally and maybe not knowing about it.  Requires the following things in the config: rpc_port, rpc_username, rpc_password
+* rpcserver - [[start up an HTTP json rpc server|JSON-RPC-Commands]].  This is done as an explicit command as a security feature to avoid starting one accidentally and maybe not knowing about it.  Requires the following things in the config: rpc_port, rpc_username, rpc_password
 
 
 ## Sending
