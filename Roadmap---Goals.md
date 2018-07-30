@@ -1,4 +1,5 @@
 * GUI Client
+* Python GUI Client (Zac)
 * General Improvements / Features to be announced (Fireduck)
 * Python Library (Zac)
 * Revamp Website (Zac)
