@@ -9,6 +9,9 @@
 * #### "Illegal Reflective" or "Protobuf Unsafe" errors
     Ignore for now. - [[Issue|https://github.com/snowblossomcoin/snowblossom/issues/37]]
 
+* #### Address Format
+    `snow:address` and `address` are both valid formats.
+
 # Node
 * #### Do I have to run a node?
     It's highly suggested and relatively easy.  Everything relies on them, although the clients and miners are light and can connect to any node.
