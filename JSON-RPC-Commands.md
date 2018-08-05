@@ -23,7 +23,7 @@ curl -d '{ "jsonrpc": "2.0", "method":"getfresh", "id":"getfresh", "params": { "
 }
 ```
 
-## getbalance
+## balance
 
 Get the wallet balance in both SNOW (double) and flakes.
 
