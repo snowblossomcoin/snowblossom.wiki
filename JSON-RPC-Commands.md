@@ -59,19 +59,17 @@ Create a transaction, possible sign and broadcast snow.
 * fee_flat - SNOW amount to use as the fee
 
 ### Input Related
-* input_specific_list -
-* input_confirmed_then_pending - (default: true)
-* input_confirmed_only -
-* inputs
+* input_specific_list - Use only the inputs included in the input array (param: inputs)
+* input_confirmed_then_pending - (default: true) prefer to use confirmed, but use pending if run out of confirmed
+* input_confirmed_only - only use outputs that are confirmed as inputs
+* inputs - Specific list of inputs to use.  each one must have, address, src_tx, src_tx_out_idx, and value
 
 ### Change related
 * split_change_over - Amount of SNOW to split change outputs if in excess of
 * change_random_from_wallet - Use a random address rather than a fresh one.  Note this can reuse an addresses that has been used before
-* change_fresh_address - (default: true)
-* change_specific_addresses
-* change_addresses
-
-
+* change_fresh_address - (default: true) use a fresh address
+* change_specific_addresses - only use addresses from the list provided with 'change_addresses'
+* change_addresses - List of change addresses to use as change for this transaction
 
 An example using an obnoxious number of features:
 ```
