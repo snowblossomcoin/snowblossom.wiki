@@ -45,21 +45,83 @@ curl -d '{ "jsonrpc": "2.0", "method":"balance", "id":"balance"}' http://cows:tw
 }
 ```
 
-## send
+## send / create_transaction
 
-Send snow.
-* broadcast - (default: true) broadcast transaction on network
-* to - map of addresses to values to send snow to
-* fee - fee to use, if not set use default recommended fee
+Create a transaction, possible sign and broadcast snow.
+* broadcast - (default: true) broadcast transaction when done making it
+* sign - (default: true) sign transaction with any keys in current wallet that match
+* outputs - list of outputs to send snow to.  Must specify snow or flakes.
+* extra - hex encoded binary data to attach as extra field to transaction
 
+
+### Fee related
+* fee_use_estimate - (default: true) use size based fee estimation for the fee
+* fee_flat - SNOW amount to use as the fee
+
+### Input Related
+* input_specific_list -
+* input_confirmed_then_pending - (default: true)
+* input_confirmed_only -
+* inputs
+
+### Change related
+* split_change_over - Amount of SNOW to split change outputs if in excess of
+* change_random_from_wallet - Use a random address rather than a fresh one.  Note this can reuse an addresses that has been used before
+* change_fresh_address - (default: true)
+* change_specific_addresses
+* change_addresses
+
+
+
+An example using an obnoxious number of features:
 ```
-curl -d '{ "jsonrpc": "2.0", "method":"send", "id":"send_test", "params": { "broadcast": true, "to": {"snowtest:j4hl7axx24yy9m3pfmag3a3jn26f20rwz3u9jhr9": 25.0, "snowtest:u4wmy9c8n56vd9285srvd4928ewm0urru2g7va2m": 50.0 }}}' http://cows:two@localhost:11323/
+{
+  "jsonrpc": "2.0",
+  "method": "send",
+  "id": "send_test",
+  "params": {
+    "input_specific_list": true,
+    "inputs": [
+      {
+        "address": "8apcj0hhtxcm9xa2j4gaxxkzz9a3fhp35vjemnff",
+        "src_tx": "a27aed7072735ecf50c50c3782470006a854a80f8e472283eea77e5dc0db3f03",
+        "src_tx_out_idx": 2,
+        "value": 2474999113
+      }
+    ],
+    "split_change_over": 2500,
+    "sign": true,
+    "broadcast": true,
+    "outputs": [
+      {
+        "address": "snowtest:j4hl7axx24yy9m3pfmag3a3jn26f20rwz3u9jhr9",
+        "snow": 25
+      },
+      {
+        "address": "snowtest:u4wmy9c8n56vd9285srvd4928ewm0urru2g7va2m",
+        "flakes": 50
+      }
+    ],
+    "change_specific_addresses": true,
+    "change_addresses": [
+      "snowtest:8apcj0hhtxcm9xa2j4gaxxkzz9a3fhp35vjemnff",
+      "m36evc3zlqr4r3uuy6g3r6t3299769cwhldzsehu"
+    ]
+  }
+}
 ```
 ```
 {
   "result": {
-    "tx_data": "0a2076778ef524431be2ff1bd5f64c87b87ae23f7365c8f3bd63fdc976a81096fe5412c1010801223a0a1421fa02f21054e2eb3e2cf98b6029670acbce24371220d716e41541cd8dbc10087b59dc0d29f3694f1eb9f543dc2d8f3189fe009aaf5718022a1c08a489f2ed4812140f4d22d81353034d728535c8ca113dff3722f7a82a1b08c0f0f50b1214956fff74c6554842ee214efa88f6329ab4953c6e2a1b0880e1eb171214e55db217079d34c69547a406c6d4aa3e5db7f063322908011225080112210210199c6716562c00b0797d20c45169e813f83e88c91de12c1f830ed591f86f7c1a4a1a483046022100aef2bbd91245f3f34064f8a4e5d44596aaab72e060f039f227781cf09edc41f60221009cd209d0e961dad2866e692bf2fe5ea46ae9b672a74bb714432eb4c5b6c283be",
-    "tx_hash": "76778ef524431be2ff1bd5f64c87b87ae23f7365c8f3bd63fdc976a81096fe54"
+    "signatures_added": 1,
+    "tx_data": "0a209c73bd7dc38b7789c324c7f554361b9dcbfb8c555d7c61e7c64659ae1ed4339c12c1010801223a0a143f43893ef759b1b29baa9551d31ac2117b14dc311220a27aed
+7072735ecf50c50c3782470006a854a80f8e472283eea77e5dc0db3f0318022a1c089283a090091214dc75966222f80751c79c269111e971514bed170e2a1b08c0f0f50b1214956fff74c655
+4842ee214efa88f6329ab4953c6e2a1808321214e55db217079d34c69547a406c6d4aa3e5db7f063322908011225080112210219a144311398579e6a0f8c57897e2671376c10a5cbd2e5cae9
+a29a7366a429d440c5061a491a473045022100df1ea4cdd520467b43e2bd851a5c9ced3d63d12b87e927a061e64c7621a7ac5702202651bbfb75862ef8ad83e2d0df03cd42319642e6fcece3
+39a5678777e2bba621",
+    "fee": 837,
+    "tx_hash": "9c73bd7dc38b7789c324c7f554361b9dcbfb8c555d7c61e7c64659ae1ed4339c",
+    "all_signed": true
   },
   "id": "send_test",
   "jsonrpc": "2.0"
