@@ -21,3 +21,4 @@
 * **[[Install from Source]]**
 * **[[Technical Design|Technical-Design]]**
 * **[[Client JSON RPC|JSON-RPC-Commands]]**
+* **[[Watch-only Wallets]]**
