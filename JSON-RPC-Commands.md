@@ -384,6 +384,37 @@ Get all unspent outputs.
   "jsonrpc": "2.0"
 }
 ```
+## get_status
+
+Returns node status and balance.
+
+```
+{
+  "jsonrpc": "2.0",
+  "method": "get_status",
+  "id": "0"
+}
+```
+```
+{
+  "result": {
+    "node_status": {
+      "connectedPeers": 6,
+      <BUNCH MORE NODE STATUS STUFF, SUPER FUN>
+      ...
+    },
+    "balance": {
+      "spendable": "543231997559",
+      "unconfirmed_snow": 0,
+      "spendable_snow": 543231.997559,
+      "confirmed": "543231997559",
+      "confirmed_snow": 543231.997559
+    }
+  },
+  "id": "0",
+  "jsonrpc": "2.0"
+}
+```
 
 
 # MrPlow
