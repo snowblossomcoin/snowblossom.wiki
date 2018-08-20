@@ -179,6 +179,54 @@ This sends the transaction on the network.
 }
 ```
 
+## get_address_hash
+
+Get the hex spechash for an address.
+
+```
+{
+  "jsonrpc": "2.0",
+  "method": "get_address_hash",
+  "id": "0",
+  "params": {
+    "address": "snowtest:08n4fjwyuwxuc54y3m67mrgl9qgc8wylrahjpyxd"
+  }
+}
+```
+```
+{
+  "result": {
+    "address": "snowtest:08n4fjwyuwxuc54y3m67mrgl9qgc8wylrahjpyxd",
+    "spechash": "79e754c9c4e38dcc52a48ef5ed8d1f281183b89f"
+  },
+  "id": "0",
+  "jsonrpc": "2.0"
+}
+```
+# get_hash_address
+
+Get the address for a given spechash
+```
+{
+  "jsonrpc": "2.0",
+  "method": "get_hash_address",
+  "id": "0",
+  "params": {
+    "spechash": "79e754c9c4e38dcc52a48ef5ed8d1f281183b89f"
+  }
+}
+```
+```
+{
+  "result": {
+    "address": "snowtest:08n4fjwyuwxuc54y3m67mrgl9qgc8wylrahjpyxd",
+    "spechash": "79e754c9c4e38dcc52a48ef5ed8d1f281183b89f"
+  },
+  "id": "0",
+  "jsonrpc": "2.0"
+}
+```
+
 
 # MrPlow
 
