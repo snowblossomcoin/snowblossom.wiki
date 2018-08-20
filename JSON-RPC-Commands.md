@@ -322,6 +322,70 @@ Get the hex bytes for a transaction and also its status.
 }
 ```
 
+## get_unspent
+
+Get all unspent outputs.
+```
+{
+  "jsonrpc": "2.0",
+  "method": "get_unspent",
+  "id": "0"
+}
+```
+```
+{
+  "result": {
+    "unspent": [
+      {
+        "address": "snowtest:y7mwxfv799l3lwqw4dcfmdzdql3ghtyuakm72le5",
+        "src_tx_out_idx": 0,
+        "src_tx": "d12824a0f6bdf10d697a85eed8e609ddc6f5f0823c862d8cf363e4438635b55f",
+        "value": 400000000000,
+        "confirmed": true
+      },
+      {
+        "address": "snowtest:kwv3dsf5jlvlmgerhjy56wrhjf2rfr4ucm07wnep",
+        "src_tx_out_idx": 0,
+        "src_tx": "3855df061bb6ece61a51329380f70988bdbe999f3093976b882c4b6fde29e978",
+        "value": 14999999093,
+        "confirmed": true
+      },
+      {
+        "address": "snowtest:u62g3790cg4lm0gsz6q8jtm3025zt5yn2en77scm",
+        "src_tx_out_idx": 1,
+        "src_tx": "40871fcabd7e029920c58c82ea5d28fb947f9ec832389c31a35b826777eb8676",
+        "value": 45852000000,
+        "confirmed": true
+      },
+      {
+        "address": "snowtest:rwzjykzctzla9y62u9xx7yvmk6tkazqhenp48f0p",
+        "src_tx_out_idx": 0,
+        "src_tx": "1b7d5d0502dfe5de22c5fb30e58fef20dc332da51e3e0ef55c061ba79c616ca0",
+        "value": 49974999233,
+        "confirmed": true
+      },
+      {
+        "address": "snowtest:09ftetv40ugkg9pv09r6aw53wmuqc56v5klwwyy0",
+        "src_tx_out_idx": 1,
+        "src_tx": "a07228f2313a76d468412a439cc87a87389761a67950c32c898d47edcbb8a1df",
+        "value": 19974999233,
+        "confirmed": true
+      },
+      {
+        "address": "snowtest:js0e77fm3kx47a3p8uwe2apk6tzuj8xudjzjyhsh",
+        "src_tx_out_idx": 1,
+        "src_tx": "a68bf5ef06915a979290b2b2076bb2ef618921522bdce12d5e7f907911a58ac5",
+        "value": 12430000000,
+        "confirmed": true
+      }
+    ]
+  },
+  "id": "0",
+  "jsonrpc": "2.0"
+}
+```
+
+
 # MrPlow
 
 If an rpc_port is specified, then MrPlow supports RPC commands.
