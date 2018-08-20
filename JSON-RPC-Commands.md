@@ -226,7 +226,70 @@ Get the address for a given spechash
   "jsonrpc": "2.0"
 }
 ```
+## parse_transaction
 
+For the given tx_data, give a json version of the transaction.
+If any integers are oddly missing, they are probably zero, which protobuf omits as default.
+All byte strings are as base64 even though everything else uses hex for json interface.
+
+```
+{
+  "jsonrpc": "2.0",
+  "method": "parse_transaction",
+  "id": "0",
+  "params": {
+    "tx_data": "0a201b7d5d0502dfe5de22c5fb30e58fef20dc332da51e3e0ef55c061ba79c616ca012a601080122380a1439484a240082fffe5c588618ac612080801de1fe12207360a94dc251c4a7fdd7465fcc98c3f6753de7fbc89fbd005bb3dafa89f4d6772a1d08c1f1f795ba0112141b8522585858bfd2934ae14c6f119bb6976e88172a1b08c0f0f50b1214956fff74c6554842ee214efa88f6329ab4953c6e322908011225080112210235762013f9aa121b588e745e4cc62267973763997d150edc430f1a68c45117e840ff051a481a463044022018b4698d72102eba38bb49f0ede1472a3b838f6464b0399de3349e5c3e1d5589022036b69c76f35fa5ff0622f6a67cf51f5da86938bde9fd0fd1592f7b1f09721b33"
+  }
+}
+```
+```
+{
+  "result": {
+    "tx": {
+      "innerData": "CAEiOAoUOUhKJACC//5cWIYYrGEggIAd4f4SIHNgqU3CUcSn/ddGX8yYw/Z1Pef7yJ+9AFuz2vqJ9NZ3Kh0IwfH3lboBEhQbhSJYWFi/0pNK4UxvEZu2l26IFyobCMDw9QsSFJVv/3TGVUhC7iFO+oj2Mpq0lTxuMikIARIlCAESIQI1diAT+aoSG1iOdF5MxiJnlzdjmX0VDtxDDxpoxFEX6ED/BQ==",
+      "txHash": "G31dBQLf5d4ixfsw5Y/vINwzLaUePg71XAYbp5xhbKA=",
+      "signatures": [
+        {
+          "signature": "MEQCIBi0aY1yEC66OLtJ8O3hRyo7g49kZLA5neM0nlw+HVWJAiA2tpx281+l/wYi9qZ89R9dqGk4ven9D9FZL3sfCXIbMw=="
+        }
+      ]
+    },
+    "inner": {
+      "outputs": [
+        {
+          "recipientSpecHash": "G4UiWFhYv9KTSuFMbxGbtpduiBc=",
+          "value": "49974999233"
+        },
+        {
+          "recipientSpecHash": "lW//dMZVSELuIU76iPYymrSVPG4=",
+          "value": "25000000"
+        }
+      ],
+      "inputs": [
+        {
+          "srcTxId": "c2CpTcJRxKf910ZfzJjD9nU95/vIn70AW7Pa+on01nc=",
+          "specHash": "OUhKJACC//5cWIYYrGEggIAd4f4="
+        }
+      ],
+      "fee": "767",
+      "claims": [
+        {
+          "sigSpecs": [
+            {
+              "signatureType": 1,
+              "publicKey": "AjV2IBP5qhIbWI50XkzGImeXN2OZfRUO3EMPGmjEURfo"
+            }
+          ],
+          "requiredSigners": 1
+        }
+      ],
+      "version": 1
+    }
+  },
+  "id": "0",
+  "jsonrpc": "2.0"
+}
+```
 
 # MrPlow
 
