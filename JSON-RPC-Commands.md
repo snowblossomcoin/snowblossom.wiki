@@ -291,6 +291,37 @@ All byte strings are as base64 even though everything else uses hex for json int
 }
 ```
 
+## get_transaction
+
+Get the hex bytes for a transaction and also its status.
+
+```
+{
+  "jsonrpc": "2.0",
+  "method": "get_transaction",
+  "id": "0",
+  "params": {
+    "tx_hash": "a07228f2313a76d468412a439cc87a87389761a67950c32c898d47edcbb8a1df"
+  }
+}
+```
+```
+{
+  "result": {
+    "tx_data": "0a20a07228f2313a76d468412a439cc87a87389761a67950c32c898d47edcbb8a1df12a501080122380a1452013f3cd4296235158f708db2c52390f2c195f0122016530e2573da7c84f9104af6ee5d6ef31e7423b440f827d801c74e48b37d43c42a1b08c0f0f50b1214956fff74c6554842ee214efa88f6329ab4953c6e2a1c08c199e9b44a12147952bcad957f1164142c7947aeba9176f80c534c3229080112250801122102a27ab7714f04fa86be92e82daad876451b6b575945c0820b9342a94d35821e6b40ff051a4a1a483046022100c21f0859d972724310e8d52888c73c9d8f648e2fa0492369327f38094ce8eca5022100941254d6b3fced1d5b90e88c5a44d0b7d00907a9756030f4e22513134db28dbe",
+    "fee": 767,
+    "tx_hash": "a07228f2313a76d468412a439cc87a87389761a67950c32c898d47edcbb8a1df",
+    "status": {
+      "heightConfirmed": 13672,
+      "confirmations": 2,
+      "confirmed": true
+    }
+  },
+  "id": "0",
+  "jsonrpc": "2.0"
+}
+```
+
 # MrPlow
 
 If an rpc_port is specified, then MrPlow supports RPC commands.
