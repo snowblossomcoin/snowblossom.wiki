@@ -5,6 +5,27 @@
   * Each component uses a config file - [[Example Configs|Config Files]]
   * By default, they're located in `configs/`
 
+All programs that take config files support a parameter to allow config entries to be specified or overridden by environment variables.
+In config:
+```
+env_override_prefix=snowblossom_
+``` 
+Then any configuration entry can be read from the environment rather than the config file.
+```
+export snowblossom_wallet_path=wallets/teapot-new7
+sbc client-generic.conf
+Aug 20, 2018 9:45:52 PM snowblossom.client.SnowBlossomClient <init>
+INFO: Starting SnowBlossomClient version 1.3.2
+Aug 20, 2018 9:45:52 PM snowblossom.lib.NetworkParams loadFromConfig
+INFO: Using network teapot - testnet
+Aug 20, 2018 9:45:52 PM snowblossom.client.Purse <init>
+WARNING: Directory wallets/teapot-new9 does not contain wallet, creating new wallet
+Total: 0.000000 (0.000000 pending) (0.000000 spendable)
+Wallet Keys: 20, Addresses: 20, Fresh pool: 20
+  1of1 ECDSA: 20
+Here is an unused address:
+snowtest:5v6q5s0038c2dn4q4zran5zj66uugs0plw8jpwrg
+```
 ---
 
 ## Node
