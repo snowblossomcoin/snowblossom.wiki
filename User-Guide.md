@@ -12,7 +12,7 @@ env_override_prefix=snowblossom_
 ``` 
 Then any configuration entry can be read from the environment rather than the config file.
 ```
-$ export snowblossom_wallet_path=wallets/teapot-new7
+$ export snowblossom_wallet_path=wallets/teapot-new9
 $ sbc client-generic.conf
 Aug 20, 2018 9:45:52 PM snowblossom.client.SnowBlossomClient <init>
 INFO: Starting SnowBlossomClient version 1.3.2
