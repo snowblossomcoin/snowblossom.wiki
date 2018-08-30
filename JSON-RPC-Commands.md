@@ -415,7 +415,92 @@ Returns node status and balance.
   "jsonrpc": "2.0"
 }
 ```
+## import_wallet
 
+Imports wallet data, in the same format used by the command line 'export', 'export_watch_only' and 'import' commands.
+
+The format for the private key is PKCS8 encoded base64.  The format for the public key is X509 encoded base64.  On import, the public and private key pair are tested to make sure Snowblossom can parse them and that something signed with the private key is verified by the public key.
+
+Example with just an address spec for watch only wallet
+```
+{
+  "jsonrpc": "2.0",
+  "method": "import_wallet",
+  "id": "import",
+  "params": {
+    "wallet": {
+      "addresses": [
+        {
+          "requiredSigners": 1,
+          "sigSpecs": [
+            {
+              "signatureType": 1,
+              "publicKey": "A91uzlbcu9kO2dSDj6VWzu2Z8zZN/sNP1411hWCDFivl"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+```
+{
+  "result": {
+    "addresses": [
+      "snowtest:kumvfk3070dknv00xzjhf4jq2pezk477nv0nm6g7"
+    ],
+    "keys": []
+  },
+  "id": "import",
+  "jsonrpc": "2.0"
+}
+```
+
+Example with a public and private key pair and associated address:
+```
+{
+  "jsonrpc": "2.0",
+  "method": "import_wallet",
+  "id": "import",
+  "params": {
+    "wallet": {
+      "keys": [
+        {
+          "signatureType": 1,
+          "publicKey": "A91uzlbcu9kO2dSDj6VWzu2Z8zZN/sNP1411hWCDFivl",
+          "privateKey": "MIGNAgEAMBAGByqGSM49AgEGBSuBBAAKBHYwdAIBAQQgZ8mfHBR27RX5KjoSxbJf/n1maefiYqaY3gVxFne4mZCgBwYFK4EEAAqhRANCAATdbs5W3LvZDtnUg4+lVs7tmfM2Tf7DT9eNdYVggxYr5SOAZXVYaC4xpLNjXl2ULU09mZeAj8EyumriVusVELMJ"
+        }
+      ],
+      "addresses": [
+        {
+          "requiredSigners": 1,
+          "sigSpecs": [
+            {
+              "signatureType": 1,
+              "publicKey": "A91uzlbcu9kO2dSDj6VWzu2Z8zZN/sNP1411hWCDFivl"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
+
+```
+```
+{
+  "result": {
+    "addresses": [
+      "snowtest:kumvfk3070dknv00xzjhf4jq2pezk477nv0nm6g7"
+    ],
+    "keys": [
+      "03dd6ece56dcbbd90ed9d4838fa556ceed99f3364dfec34fd78d75856083162be5"
+    ]
+  },
+  "id": "import",
+  "jsonrpc": "2.0"
+}
+```
 
 # MrPlow
 
