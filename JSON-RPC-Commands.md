@@ -444,6 +444,7 @@ Example with just an address spec for watch only wallet
   }
 }
 ```
+```
 {
   "result": {
     "addresses": [
@@ -485,7 +486,6 @@ Example with a public and private key pair and associated address:
     }
   }
 }
-
 ```
 ```
 {
