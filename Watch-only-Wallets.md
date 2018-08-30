@@ -85,5 +85,7 @@ This is safe to do while the regular client is running (as rpcserver for example
 
 However, if the watch client is running, it will need to be restarted to see the new addresses.
 
+The rpc import_wallet can be used without needing a restart: https://github.com/snowblossomcoin/snowblossom/wiki/JSON-RPC-Commands#import_wallet
+
 
 
