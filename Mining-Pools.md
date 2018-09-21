@@ -34,7 +34,7 @@ pool_host=snow.vauxhall.io
 
 ```
 #HAMSTERPOOL
-#fee 0.6% (0.5% donation to fireduck, 0.1% to operator fydel)
+#fee 0.6% (0.1% donation to fireduck, 0.5% to operator fydel)
 pool_host=snowblossom.hamster.science
 ```
 
