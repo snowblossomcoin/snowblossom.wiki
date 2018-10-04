@@ -30,6 +30,10 @@ For example, to saturate my Intel 750 NVME I had to go to 128 threads.
 
 Arktika is our next generation advanced mining agent.  It has some complicated tuning options and is not simple.
 
+It is not included in the release zip files, you'll have to build it from source:
+
+```bazel build :Arktika_deploy.jar```
+
 ## Principals Of Operation
 
 The configuration of a node consists of an ordered number of layers.  Each layer provides access to some or all of the 1gb chunk files (see the chunked torrents on https://snowblossom.org/snowfields/index.html).  The first layer to provide any given chunk is the one that is used (with the exception of doing the PoW proof for actual shares, which skips remote sources).
