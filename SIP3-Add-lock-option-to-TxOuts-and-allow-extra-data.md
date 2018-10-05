@@ -54,4 +54,4 @@ If passed, this change will be set to be activated at block 35000.  At that poin
 # Sponsors
 
 * Joseph Gleason - Fireduck (slack) - fireduck64 (github)
-
+* Zachary Coon - Clueless (slack) - cluelessperson (github)
