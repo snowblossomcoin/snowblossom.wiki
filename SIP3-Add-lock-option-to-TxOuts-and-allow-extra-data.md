@@ -34,6 +34,9 @@ At that time, all nodes will need to be running Snowblossom 1.4.0 or higher to p
 
 The code for this is already in master, but set to not be enabled yet.
 
+* Most of the code is in this function: [validateTransactionOutput](https://github.com/snowblossomcoin/snowblossom/blob/master/lib/src/Validation.java#L402)
+* The change will be activated by overriding these two lines in the prod config and setting them to 35000: [NetworkParams](https://github.com/snowblossomcoin/snowblossom/blob/master/lib/src/NetworkParams.java#L53)
+
 # Questions
 
 # Deployment
