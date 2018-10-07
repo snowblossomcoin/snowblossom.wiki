@@ -10,6 +10,6 @@ Snowblossom is a fresh take on cryptocurrency.
 * Portable
 * Quantum Resistant
 * Genuinely ASIC Resistant
-* Low Energy Proof of Work
+* Low Energy
 * Ready to go Block Explorer
 * **and far more**
