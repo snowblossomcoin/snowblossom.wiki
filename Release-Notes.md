@@ -1,3 +1,21 @@
+### 1.4.0
+* allow signing arbitrary data
+* implemented SIP3
+
+### 1.3.3
+* explorer shows tx status
+* watch only wallet
+* rpc import wallet
+* rpc features, estimate transaction size, transaction status, get_status, get_unspent, etc
+
+
+### 1.3.0
+* rpc calls
+* wallet stats
+* updated "bouncy castle" library to 1.6.0
+* wallet maintains a pool of new keys
+* minor improvements and tuning
+
 ### 1.2.0
 * new experimental distributed miner "arktika"
 * explorer improvements: address history, search by block index
