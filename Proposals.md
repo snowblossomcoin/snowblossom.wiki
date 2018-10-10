@@ -18,4 +18,4 @@
 |-|-|-|-|
 | 1 | [[SIP1-Fix-Block-Reward-Halving-Time]] | 1000 blocks, \>25% voting and \>50% agreement | PASSED |
 | 2 | [[SIP2-Increase-Work-Weighting-For-Higher-Fields]] | 1000 blocks, \>25% voting and \>50% agreement | PASSED 7289 |
-| 3 | [[SIP3-Add lock option to TxOuts and allow extra data]] | 1000 blocks, \>25% voting and \>50% agreement | PENDING |
+| 3 | [[SIP3-Add lock option to TxOuts and allow extra data]] | 1000 blocks, \>25% voting and \>50% agreement | PASSED 22157 |
