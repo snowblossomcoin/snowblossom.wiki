@@ -17,8 +17,7 @@
     It's highly suggested and relatively easy.  Everything relies on them, although the clients and miners are light and can connect to any node.
    
 * #### RocksDB Error
-    Edit `configs/node.conf` and set `db_type=lobstack` - 
- [[Issue|https://github.com/snowblossomcoin/snowblossom/issues/32]]
+    [[Fixed|https://github.com/snowblossomcoin/snowblossom/issues/32]] - Upgrade to a recent release.
 
 * #### Block too far into the Future
     Make sure your clock is correct.
@@ -37,19 +36,19 @@
     * the path looks like `snowblossom_home/snow/snowblossom.#/*`
 
 * #### Can I mine in RAM?
-    * You must have enough ram for the current field + OS
+    * You must have enough ram for the current field + overhead.
     * Windows likely requires `memfield=True`
-    * Linux will automatically load files into ram
+    * Linux kernel typically automatically loads files into ram
 
 * #### Directory Not Present
     Make sure the you have the snowfield in place.
 
 * #### GPU mining possible?
-    Since the POW is IO based, it's hard to say exactly if this will ever be feasible.  For now, no.
+    Our POW is intended to make this infeasible.
 
 * #### When will the mining field change?
     * The snowfield increases each time the average difficulty doubles.
-    * The difficulty may drop again, but the activated snowfield is permanent.
+    * The difficulty may drop, but the activated snowfield is permanent.
     * [Here, you may review the code that determines the exact difficulties for each activation](https://github.com/snowblossomcoin/snowblossom/blob/master/lib/src/NetworkParamsProd.java#L30-L41)
 
 # Network Diagram
