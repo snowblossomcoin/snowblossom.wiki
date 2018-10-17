@@ -1,4 +1,4 @@
-## 1. Install Java
+## 1. Install **64 Bit** Java
 * Windows: [Install Java 1.8+](https://java.com/en/download/) **(64 Bit)**
 * Linux: `sudo apt-get install openjdk-8-jdk`
 
@@ -16,8 +16,8 @@
 
 ## Mining
 
-1. Mining requires the current **mining field**, no exceptions.
-    * [Download the current snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory.
+1. [Determine the current "activated field"](https://explorer.snowblossom.org)
+2. [Download the current (or greater) snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory.
     * Ex. `snow/snowblossom.N/*`
 2. Run the **Miner**
 
