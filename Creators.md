@@ -33,4 +33,4 @@ Without really meaning to, the projects I've worked on have ended up being an in
 * Various recovery, documentation, and support roles for Bitcoin
 
 ## About Me
-It's enjoyable working with and talking to the people in these spaces.  I've learned a lot and developed some formidable skills. My work has generally revolved around smoothing out operations, site reliability, monitoring, conceptualizing information for laymen or experts, and generally trying to make life easier and safer.  My focus will likely be community, project management, and python implementations.
+All about bringing technology to people.  I've always enjoyed consulting, teaching, and the constant challenges.   Most of my work has been in site reliability, monitoring, data visualization, frontends, backends building tools to make life easier, and smoothing out operations.  My focus will likely be community, project management, testing, documentation, python tooling and implementations.
