@@ -51,7 +51,7 @@ pool_host=snow.cnpool.vip
 ```
 
 ```
-# satoshis.guru
+# SATOSHIS.GURU
 # fee 1.1% ( 1% pool fee, 0.1%  for fireduck )
 # pool_host=snowblossom.satoshis.guru
 ```
