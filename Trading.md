@@ -6,5 +6,5 @@ Please use a reputable escrow service.  (clueless offers free escrow when availa
 * [Discord - #trade](https://discord.gg/cfkBs53)
 
 ### Known Exchanges
-* [qtrade.io](https://qtrade.io/market/SNOW_BTC) - Bitcoin / Snowblossom
+* [qtrade.io](https://qtrade.io/) - [BTC/SNOW](https://qtrade.io/market/SNOW_BTC)
 
