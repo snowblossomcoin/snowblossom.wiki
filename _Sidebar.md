@@ -12,6 +12,7 @@
 * **[[User Guide]]**
 * **[[Config Files|Config-Files]]**
 * **[[Mining Pools|Mining-Pools]]**
+* **[[Trading]]**
 
 **Further**
 * **[[Proposals]]**
