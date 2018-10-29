@@ -1,3 +1,6 @@
+### 1.4.1
+* node bug fix for 1.4.0
+
 ### 1.4.0
 * allow signing arbitrary data
 * implemented SIP3
