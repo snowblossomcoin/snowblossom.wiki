@@ -15,6 +15,8 @@
 ---
 
 ## Mining
+Snowblossom mines using large fields of data called snowfields.
+
 
 1. [Determine the current "activated field"](https://explorer.snowblossom.org)
 2. [Download the current (or greater) snowfield](https://snowblossom.org/snowfields/index.html) to the snow directory.
