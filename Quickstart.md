@@ -1,5 +1,5 @@
 ## 1. Install **64 Bit** Java
-* Windows: [Install Java 1.8+](https://java.com/en/download/) **(64 Bit)**
+* Windows: [Install Java 1.8+](https://www.java.com/en/download/manual.jsp) **(64 Bit)**
 * Linux: `sudo apt-get install openjdk-8-jdk`
 
 ## 2. Download
