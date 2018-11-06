@@ -9,7 +9,7 @@ As Snowblossom's mining community grows some band together to reap rewards!  We 
 Contact clueless to be added.
 
 ```
-#SNOWDAY
+#SNOWDAY - CURRENTLY DOWN
 #fee 1.5% (1% donation to fireduck, 0.5% to operator clueless)
 pool_host=snowday.fun
 ```
