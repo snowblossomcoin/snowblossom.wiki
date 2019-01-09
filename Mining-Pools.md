@@ -9,44 +9,44 @@ As Snowblossom's mining community grows some band together to reap rewards!  We 
 Contact clueless to be added.
 
 ```
-#SNOWDAY - CURRENTLY DOWN
-#fee 1.5% (1% donation to fireduck, 0.5% to operator clueless)
+# SNOWDAY - CURRENTLY DOWN
+# fee 1.5% (1% donation to fireduck, 0.5% to operator clueless)
 pool_host=snowday.fun
 ```
 
 ```
-#SNOWPLOUGH
-#fee 0.5%
+# SNOWPLOUGH
+# fee 0.5%
 pool_host=snowplough.kekku.li
 ```
 
 ```
-#PROTOPOOL
-#fee 3% (1% donation to fireduck, %2 to pool operator)
+# PROTOPOOL
+# fee 3% (1% donation to fireduck, %2 to pool operator)
 pool_host=snow.protopool.io
 ```
 
 ```
-#VAUXHALL
-#fee 1%
+# VAUXHALL
+# fee 1%
 pool_host=snow.vauxhall.io
 ```
 
 ```
-#HAMSTERPOOL
-#fee 0.6% (0.1% donation to fireduck, 0.5% to operator fydel)
+# HAMSTERPOOL
+# fee 0.6% (0.1% donation to fireduck, 0.5% to operator fydel)
 pool_host=snowblossom.hamster.science
 ```
 
 ```
-#FINDSNOW.ORG
-#fee 0.68% to operator allstar
+# FINDSNOW.ORG
+# fee 0.68% to operator allstar
 pool_host=findsnow.org
 ```
 
 ```
-#SNOW.CNPOOL.VIP
-#fee 0.66%
+# SNOW.CNPOOL.VIP
+# fee 0.66%
 pool_host=snow.cnpool.vip
 ```
 
@@ -55,3 +55,7 @@ pool_host=snow.cnpool.vip
 # fee 1.1% ( 1% pool fee, 0.1%  for fireduck )
 # pool_host=snowblossom.satoshis.guru
 ```
+
+# SNOWTOOLS
+# fee 0.42%
+pool_host=pool.snow.tools
