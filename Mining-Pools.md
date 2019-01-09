@@ -1,4 +1,5 @@
-As Snowblossom's mining community grows, some band together to work for block rewards. We have ready made mining pool software and have even designed coinbases to allow [immediate payouts](https://explorer.snowblossom.org/?search=000000000439432c1ad150d37c26b3f4384e0ffe090f04b05a51797567466c41)
+As Snowblossom's mining community grows, some band together to work for block rewards.
+We have ready made mining pool software to help people get started.
 
 1. Choose a pool from below.
 2. Modify your **pool-miner.conf** and set `pool_host=`
