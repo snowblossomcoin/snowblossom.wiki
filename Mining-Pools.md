@@ -65,5 +65,6 @@ pool_host=pool.snow.tools
 
 ```
 # SNOW-POOL.ORG
-# fee 0.5% ( 0.25% donation to fireduck, 0.25% to operator ) 
+# fee 0.5% ( 0.25% donation to fireduck, 0.25% to operator )
+pool_host=snow-pool.org
 ```
