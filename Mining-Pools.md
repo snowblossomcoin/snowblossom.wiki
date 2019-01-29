@@ -23,7 +23,7 @@ pool_host=snowplough.kekku.li
 
 ```
 # PROTOPOOL
-# fee 3% (1% donation to fireduck, %2 to pool operator)
+# fee 3% (1% donation to fireduck, %2 to operator)
 pool_host=snow.protopool.io
 ```
 
@@ -53,7 +53,7 @@ pool_host=snow.cnpool.vip
 
 ```
 # SATOSHIS.GURU
-# fee 1.1% ( 1% pool fee, 0.1%  for fireduck )
+# fee 1.1% ( 0.1% donation to fireduck, 1% to operator )
 pool_host=snowblossom.satoshis.guru
 ```
 
@@ -61,4 +61,9 @@ pool_host=snowblossom.satoshis.guru
 # SNOWTOOLS
 # fee 0.42%
 pool_host=pool.snow.tools
+```
+
+```
+# SNOW-POOL.ORG
+# fee 0.5% ( 0.25% donation to fireduck, 0.25% to operator ) 
 ```
