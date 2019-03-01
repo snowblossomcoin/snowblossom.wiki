@@ -1,3 +1,5 @@
+[NEW WIKI VERSION](https://wiki.snowblossom.org/index.php/JSON-RPC-Commands)
+
 # SnowBlossomClient
 
 Turn on rpcserver by running the client with the command 'rpcserver'.  This is done to make sure that running the client (with full access to the wallet in question) is intentional.  Requires the following config settings, rpc_port, rpc_username, rpc_password.
