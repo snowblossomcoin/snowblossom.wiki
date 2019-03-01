@@ -1,9 +1,3 @@
-* GUI Client
-* Python GUI Client (Zac)
-* General Improvements / Features to be announced (Fireduck)
-* Python Library (Zac)
-* Revamp Website (Zac)
-* Website Orderbook (Zac)
-* Website Escrow (Zac)
-* Android Application (will be looking to hire with donations)
-* iPhone Application (will be looking to hire with donations)
+# Roadmap --- Goals
+
+For up-to-date information, please refer to the [Snowblossom wiki page](https://wiki.snowblossom.org/index.php/Roadmap---Goals).
